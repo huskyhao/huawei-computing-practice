@@ -1,0 +1,11 @@
+{
+  "title": "跨Stream依赖不是免费并行：昇腾Event与主机屏障实测",
+  "category": "昇腾",
+  "tags": [
+    "Ascend310B",
+    "CANN",
+    "pyACL",
+    "Event同步",
+    "Stream"
+  ]
+}

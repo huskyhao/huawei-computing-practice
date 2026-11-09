@@ -9,9 +9,19 @@
 | 鲲鹏 TaiShan-v110 | GCC 自动向量化、NEON 与单核求和吞吐 | [技术博客](kunpeng-simd-sum-lab/blog.md) | [项目说明](kunpeng-simd-sum-lab/README.md) |
 | 鲲鹏 TaiShan-v110 | 伪共享、缓存行填充、LSE 与 LL/SC 原子指令 | [技术博客](kunpeng-false-sharing-lab/blog.md) | [项目说明](kunpeng-false-sharing-lab/README.md) |
 | 鲲鹏 TaiShan-v110 | CPU 亲和性、NUMA 页位置与本地/远端访存 | [技术博客](kunpeng-numa-locality/blog.md) | [项目说明](kunpeng-numa-locality/README.md) |
+| 鲲鹏 TaiShan-v110 | 独立随机指针链与内存级并行 | [技术博客](kunpeng-memory-level-parallelism/blog.md) | [项目说明](kunpeng-memory-level-parallelism/README.md) |
+| 鲲鹏 TaiShan-v110 | 矩阵转置、缓存分块与共享负载双时钟 | [技术博客](kunpeng-transpose-blocking/blog.md) | [项目说明](kunpeng-transpose-blocking/README.md) |
+| 鲲鹏 TaiShan-v110 | LSE 原子内存序、争用与 GCC 指令映射 | [技术博客](kunpeng-atomic-memory-order/blog.md) | [项目说明](kunpeng-atomic-memory-order/README.md) |
 | 昇腾 Ascend310B1 / Orange Pi AIpro | ONNX 转 OM、pyACL 数字分类与静态 batch 测试 | [技术博客](orangepi-ascend-onnx-om-lab/blog.md) | [项目说明](orangepi-ascend-onnx-om-lab/README.md) |
 | 昇腾 Ascend310B1 / Orange Pi AIpro | 同步/异步推理、分组等待与双 Stream | [实验报告](orangepi-ascend-async-streams/report.md) | [项目说明](orangepi-ascend-async-streams/README.md) |
 | 昇腾 Ascend310B1 / Orange Pi AIpro | 模型常驻、Dataset 与 I/O 内存复用、独立进程启动 | [技术博客](orangepi-ascend-resource-reuse/blog.md) | [项目说明](orangepi-ascend-resource-reuse/README.md) |
+| 昇腾 Ascend310B1 / Orange Pi AIpro | NumPy 输入布局、连续化与 pyACL 同步拷贝 | [技术博客](orangepi-ascend-input-layout/blog.md) | [项目说明](orangepi-ascend-input-layout/README.md) |
+| 昇腾 Ascend310B1 / Orange Pi AIpro | 同步/异步 D2D 复制与完成计时 | [技术博客](orangepi-ascend-memcpy-synchronization/blog.md) | [项目说明](orangepi-ascend-memcpy-synchronization/README.md) |
+| 昇腾 Ascend310B1 / Orange Pi AIpro | ATC 精度策略、数值误差与分类指标 | [技术博客](orangepi-ascend-precision-modes/blog.md) | [项目说明](orangepi-ascend-precision-modes/README.md) |
+| 鲲鹏 TaiShan-v110 | 同多重集合的分支模式与无分支求和 | [技术博客](kunpeng-branch-patterns/blog.md) | [项目说明](kunpeng-branch-patterns/README.md) |
+| 昇腾 Ascend310B1 / Orange Pi AIpro | 跨 Stream Event 依赖、主机屏障与回收成本 | [技术博客](orangepi-ascend-event-dependency/blog.md) | [项目说明](orangepi-ascend-event-dependency/README.md) |
+| 昇腾 Ascend310B1 / Orange Pi AIpro | CPU 归一化、uint8 输入与 ONNX 图内预处理 | [技术博客](orangepi-ascend-graph-preprocessing/blog.md) | [项目说明](orangepi-ascend-graph-preprocessing/README.md) |
+| 鲲鹏 TaiShan-v110 | 匿名内存需求分页、可写预填充与阶段缺页 | [技术博客](kunpeng-demand-paging/blog.md) | [项目说明](kunpeng-demand-paging/README.md) |
 
 这些结果来自具体软硬件和受控微基准，各篇正文记录了计时范围、异常结果与适用边界。
 
@@ -23,9 +33,19 @@ huawei-computing-practice/
 ├── kunpeng-simd-sum-lab/
 ├── kunpeng-false-sharing-lab/
 ├── kunpeng-numa-locality/
+├── kunpeng-memory-level-parallelism/
+├── kunpeng-transpose-blocking/
+├── kunpeng-atomic-memory-order/
+├── kunpeng-branch-patterns/
+├── kunpeng-demand-paging/
 ├── orangepi-ascend-onnx-om-lab/
 ├── orangepi-ascend-async-streams/
-└── orangepi-ascend-resource-reuse/
+├── orangepi-ascend-resource-reuse/
+├── orangepi-ascend-input-layout/
+├── orangepi-ascend-memcpy-synchronization/
+├── orangepi-ascend-precision-modes/
+├── orangepi-ascend-event-dependency/
+└── orangepi-ascend-graph-preprocessing/
 ```
 
 各项目都是普通目录，一次克隆即可获取完整公开内容：
@@ -46,3 +66,13 @@ cd huawei-computing-practice
 资源复用实验保留 24,000 条逐请求计时和 12 个独立进程的阶段记录，附可在普通电脑上运行的统计复核脚本。
 
 各实验的公开内容和迁移前的完整 Git 提交历史均集中保存在本仓库，按上述子目录访问与复现。
+
+输入布局实验保留 43,200 条完成请求计时及非连续输入负对照摘要；内存级并行实验保留 90 条批次计时、180 次页面位置检查及正式构建汇编。两个新增目录均提供分类标签和标准库统计复核脚本。
+
+复制同步实验保留 1296 个完成窗口、20,736 次正式调用与字节验证计数；矩阵转置实验保留 135 条双时钟批次、270 次全页查询与标量构建汇编。
+
+精度策略实验保留同一源图的三次独立编译证据、32,400 条完成请求及误差摘要；原子内存序实验保留 81 条计数对照、162 次页面位置查询与 GCC 的真实 RMW 汇编。
+
+Event 依赖实验保留 2160 个正式窗口、4320 次链内复制及两种完成边界；分支模式实验保留 144 条批次、288 次页面位置查询、精确求和与实际 tbz/umaddl 汇编。分类标签均随 metadata.json 交付。
+
+图内预处理实验保留同一权重的两次独立编译、24,300 条逐请求计时和跨路径数值一致性证据；需求分页实验保留 162 条独立映射记录、阶段缺页与精确 VMA 驻留量、162 次全页位置查询及独立内核检查。两项均附本地可复核统计和分类标签。

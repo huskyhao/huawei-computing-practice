@@ -1,0 +1,101 @@
+{
+  "rounds": 9,
+  "repeats": 1200,
+  "modes": [
+    "allow_fp32_to_fp16",
+    "force_fp32",
+    "must_keep_origin_dtype"
+  ],
+  "seed": 1107,
+  "batch": 32,
+  "python": "3.10.12",
+  "numpy": "1.24.0",
+  "onnx": "1.16.2",
+  "script_sha256": "a69a458a15ccabee51d7beae4efe555a1034f0b3577acf8344537fa5500016fc",
+  "input_hashes": {
+    "digits_b32.onnx": "8b08005ff2fa58e92431eef5c4aa72de5cf5f2642109c212bc105709250becb2",
+    "test_data.npz": "c3ddfc42846a516789b294426374d5dbfed3d8ed6e4b50f8a190657197414165",
+    "weights.npz": "18bb5f78f9a384950cfbe93108cabf66dbf14c612eb16d8ddc1d50f94321cebb"
+  },
+  "cpu_reference_recomputed_max_delta": 0.0,
+  "validation": {
+    "allow_fp32_to_fp16": {
+      "samples": 360,
+      "correct": 352,
+      "cpu_prediction_agreement": 1.0,
+      "max_abs_error": 0.03662109375,
+      "mean_abs_error": 0.00613356800749898,
+      "rmse": 0.007982709460549577,
+      "om_sha256": "8bf8d26004a145fd8c0cb2a24a2a00c1e6de4b7c5e20eaa950695437aaedd93b"
+    },
+    "force_fp32": {
+      "samples": 360,
+      "correct": 352,
+      "cpu_prediction_agreement": 1.0,
+      "max_abs_error": 0.029016494750976562,
+      "mean_abs_error": 0.005088374018669128,
+      "rmse": 0.006556114976581132,
+      "om_sha256": "e6c38fc1dfecbe568e9c8309e96d6a4c71e8d870e2f939adfb444ab7fc71327a"
+    },
+    "must_keep_origin_dtype": {
+      "samples": 360,
+      "correct": 352,
+      "cpu_prediction_agreement": 1.0,
+      "max_abs_error": 2.288818359375e-05,
+      "mean_abs_error": 3.1329070679930737e-06,
+      "rmse": 4.298432376779889e-06,
+      "om_sha256": "c63aaf03080eb3691060bd2fa8236e33a57e193c5457f10e36697521a7f78823"
+    }
+  },
+  "orders": [
+    [
+      "force_fp32",
+      "allow_fp32_to_fp16",
+      "must_keep_origin_dtype"
+    ],
+    [
+      "allow_fp32_to_fp16",
+      "must_keep_origin_dtype",
+      "force_fp32"
+    ],
+    [
+      "force_fp32",
+      "allow_fp32_to_fp16",
+      "must_keep_origin_dtype"
+    ],
+    [
+      "must_keep_origin_dtype",
+      "allow_fp32_to_fp16",
+      "force_fp32"
+    ],
+    [
+      "must_keep_origin_dtype",
+      "force_fp32",
+      "allow_fp32_to_fp16"
+    ],
+    [
+      "allow_fp32_to_fp16",
+      "must_keep_origin_dtype",
+      "force_fp32"
+    ],
+    [
+      "force_fp32",
+      "allow_fp32_to_fp16",
+      "must_keep_origin_dtype"
+    ],
+    [
+      "allow_fp32_to_fp16",
+      "force_fp32",
+      "must_keep_origin_dtype"
+    ],
+    [
+      "must_keep_origin_dtype",
+      "force_fp32",
+      "allow_fp32_to_fp16"
+    ]
+  ],
+  "timed_outputs_verified": 32400,
+  "run_mode": 0,
+  "soc": "Ascend310B1",
+  "rows": 32400
+}

@@ -1,0 +1,11 @@
+{
+  "title": "NumPy切片不能直接当连续输入：昇腾pyACL输入布局与拷贝实测",
+  "category": "昇腾",
+  "tags": [
+    "Ascend310B",
+    "CANN",
+    "pyACL",
+    "NumPy",
+    "内存布局"
+  ]
+}

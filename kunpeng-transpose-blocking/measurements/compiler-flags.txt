@@ -1,0 +1,1 @@
+-O3 -mtune=tsv110 -fno-tree-loop-vectorize -fno-tree-slp-vectorize -fno-loop-interchange -fno-loop-unroll-and-jam -fno-lto -Wall -Wextra -Werror -std=c11

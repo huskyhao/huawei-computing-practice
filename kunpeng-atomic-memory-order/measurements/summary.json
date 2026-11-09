@@ -1,0 +1,138 @@
+{
+  "rows": 81,
+  "rounds": 9,
+  "page_checks": 162,
+  "rmw_forms": {
+    "relaxed": [
+      "ldadd"
+    ],
+    "acq_rel": [
+      "ldaddal"
+    ],
+    "seq_cst": [
+      "ldaddal"
+    ]
+  },
+  "minor_faults": 0,
+  "major_faults": 0,
+  "involuntary_switches": 397,
+  "groups": [
+    {
+      "threads": 1,
+      "mode": "relaxed",
+      "p50_ns_per_op": 67.896165625,
+      "min_ns_per_op": 60.744471875,
+      "max_ns_per_op": 74.093821875,
+      "million_ops_per_second": 14.728372225364533,
+      "paired_speedup_vs_seq_cst": 1.1345941184630193,
+      "paired_speedup_min": 0.9937869991020329,
+      "paired_speedup_max": 1.314778695653941,
+      "start_skew_us_p50": 0.0,
+      "mean_worker_cpu_share_p50": 0.9978740975477582
+    },
+    {
+      "threads": 1,
+      "mode": "acq_rel",
+      "p50_ns_per_op": 73.68349375,
+      "min_ns_per_op": 63.603675,
+      "max_ns_per_op": 79.8231375,
+      "million_ops_per_second": 13.571560591207716,
+      "paired_speedup_vs_seq_cst": 1.060797877429677,
+      "paired_speedup_min": 0.91723354784194,
+      "paired_speedup_max": 1.1321144001592236,
+      "start_skew_us_p50": 0.0,
+      "mean_worker_cpu_share_p50": 0.998252146698479
+    },
+    {
+      "threads": 1,
+      "mode": "seq_cst",
+      "p50_ns_per_op": 76.702,
+      "min_ns_per_op": 68.983065625,
+      "max_ns_per_op": 79.8655375,
+      "million_ops_per_second": 13.037469687882975,
+      "paired_speedup_vs_seq_cst": 1.0,
+      "paired_speedup_min": 1.0,
+      "paired_speedup_max": 1.0,
+      "start_skew_us_p50": 0.0,
+      "mean_worker_cpu_share_p50": 0.9984349246304011
+    },
+    {
+      "threads": 2,
+      "mode": "relaxed",
+      "p50_ns_per_op": 33.17355,
+      "min_ns_per_op": 29.029303125,
+      "max_ns_per_op": 35.5117890625,
+      "million_ops_per_second": 30.144497649482798,
+      "paired_speedup_vs_seq_cst": 1.0652585384047404,
+      "paired_speedup_min": 0.8981393722903199,
+      "paired_speedup_max": 1.2970195956090491,
+      "start_skew_us_p50": 2.96,
+      "mean_worker_cpu_share_p50": 0.9981826182145276
+    },
+    {
+      "threads": 2,
+      "mode": "acq_rel",
+      "p50_ns_per_op": 36.0547390625,
+      "min_ns_per_op": 31.9496109375,
+      "max_ns_per_op": 38.398134375,
+      "million_ops_per_second": 27.735604971832544,
+      "paired_speedup_vs_seq_cst": 0.9596265728511683,
+      "paired_speedup_min": 0.8477977661567344,
+      "paired_speedup_max": 1.2009710994622342,
+      "start_skew_us_p50": 2.9,
+      "mean_worker_cpu_share_p50": 0.9978594842536933
+    },
+    {
+      "threads": 2,
+      "mode": "seq_cst",
+      "p50_ns_per_op": 36.071640625,
+      "min_ns_per_op": 31.8919,
+      "max_ns_per_op": 38.370559375,
+      "million_ops_per_second": 27.72260930396758,
+      "paired_speedup_vs_seq_cst": 1.0,
+      "paired_speedup_min": 1.0,
+      "paired_speedup_max": 1.0,
+      "start_skew_us_p50": 2.89,
+      "mean_worker_cpu_share_p50": 0.9979651415644631
+    },
+    {
+      "threads": 4,
+      "mode": "relaxed",
+      "p50_ns_per_op": 21.2890203125,
+      "min_ns_per_op": 21.27036875,
+      "max_ns_per_op": 21.4045640625,
+      "million_ops_per_second": 46.97257014747846,
+      "paired_speedup_vs_seq_cst": 1.0006673249118285,
+      "paired_speedup_min": 0.9932141370842272,
+      "paired_speedup_max": 1.015827334116552,
+      "start_skew_us_p50": 2.66,
+      "mean_worker_cpu_share_p50": 0.9978302281472625
+    },
+    {
+      "threads": 4,
+      "mode": "acq_rel",
+      "p50_ns_per_op": 21.3206421875,
+      "min_ns_per_op": 21.254671875,
+      "max_ns_per_op": 21.6596609375,
+      "million_ops_per_second": 46.902902417558806,
+      "paired_speedup_vs_seq_cst": 1.000719785352269,
+      "paired_speedup_min": 0.9898884422150739,
+      "paired_speedup_max": 1.017468953516837,
+      "start_skew_us_p50": 2.63,
+      "mean_worker_cpu_share_p50": 0.9981425192656578
+    },
+    {
+      "threads": 4,
+      "mode": "seq_cst",
+      "p50_ns_per_op": 21.3128828125,
+      "min_ns_per_op": 21.259315625,
+      "max_ns_per_op": 21.6858390625,
+      "million_ops_per_second": 46.9199783434975,
+      "paired_speedup_vs_seq_cst": 1.0,
+      "paired_speedup_min": 1.0,
+      "paired_speedup_max": 1.0,
+      "start_skew_us_p50": 2.69,
+      "mean_worker_cpu_share_p50": 0.9979367343795639
+    }
+  ]
+}

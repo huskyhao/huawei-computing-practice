@@ -1,0 +1,11 @@
+{
+  "title": "提交完成不等于复制完成：昇腾pyACL同步与异步内存拷贝实测",
+  "category": "昇腾",
+  "tags": [
+    "Ascend310B",
+    "CANN",
+    "pyACL",
+    "异步拷贝",
+    "Stream同步"
+  ]
+}

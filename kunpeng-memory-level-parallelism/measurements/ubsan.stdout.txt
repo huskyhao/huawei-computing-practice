@@ -1,0 +1,1 @@
+{"mib":1,"chains":16,"passes":128,"loads":1048576,"elapsed_ns":5355730,"ns_per_load":5.107622147,"cpu_before":4,"cpu_after":4,"minor_faults":0,"major_faults":0,"voluntary_switches":0,"involuntary_switches":0,"pages_per_check":256,"page_checks":2,"numa_node":0,"node_bytes":128,"checksum_ok":true}

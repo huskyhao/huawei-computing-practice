@@ -1,0 +1,123 @@
+{
+  "rounds": 9,
+  "repeats": 1200,
+  "seed": 731,
+  "python": "3.10.12",
+  "numpy": "1.24.0",
+  "batch": 32,
+  "input_bytes": 8192,
+  "output_bytes": 1280,
+  "c_strides": [
+    256,
+    4
+  ],
+  "strided_strides": [
+    512,
+    8
+  ],
+  "policies": [
+    "c_bytes",
+    "c_pointer",
+    "strided_bytes",
+    "strided_pointer"
+  ],
+  "model_sha256": "2004eec2746d88a02a49d76cc8a3c24a1c9017b80b55d5e8720d46e0e8637061",
+  "data_sha256": "c3ddfc42846a516789b294426374d5dbfed3d8ed6e4b50f8a190657197414165",
+  "script_sha256": "f3f6450ad792048db11e2c8553eb21511d9c991d2fdbae2b9cd2a744a6544f0b",
+  "validation": {
+    "c_bytes": {
+      "correct": 352,
+      "samples": 360,
+      "bitwise_equal_to_baseline": true,
+      "max_abs_cpu_logit_error": 0.03662109375,
+      "cpu_prediction_agreement": 1.0
+    },
+    "c_pointer": {
+      "correct": 352,
+      "samples": 360,
+      "bitwise_equal_to_baseline": true,
+      "max_abs_cpu_logit_error": 0.03662109375,
+      "cpu_prediction_agreement": 1.0
+    },
+    "strided_bytes": {
+      "correct": 352,
+      "samples": 360,
+      "bitwise_equal_to_baseline": true,
+      "max_abs_cpu_logit_error": 0.03662109375,
+      "cpu_prediction_agreement": 1.0
+    },
+    "strided_pointer": {
+      "correct": 352,
+      "samples": 360,
+      "bitwise_equal_to_baseline": true,
+      "max_abs_cpu_logit_error": 0.03662109375,
+      "cpu_prediction_agreement": 1.0
+    }
+  },
+  "round_orders": [
+    [
+      "c_pointer",
+      "strided_pointer",
+      "strided_bytes",
+      "c_bytes"
+    ],
+    [
+      "strided_pointer",
+      "strided_bytes",
+      "c_pointer",
+      "c_bytes"
+    ],
+    [
+      "strided_pointer",
+      "c_pointer",
+      "strided_bytes",
+      "c_bytes"
+    ],
+    [
+      "c_bytes",
+      "c_pointer",
+      "strided_pointer",
+      "strided_bytes"
+    ],
+    [
+      "strided_pointer",
+      "c_pointer",
+      "c_bytes",
+      "strided_bytes"
+    ],
+    [
+      "strided_bytes",
+      "strided_pointer",
+      "c_pointer",
+      "c_bytes"
+    ],
+    [
+      "c_bytes",
+      "strided_pointer",
+      "c_pointer",
+      "strided_bytes"
+    ],
+    [
+      "strided_bytes",
+      "c_bytes",
+      "c_pointer",
+      "strided_pointer"
+    ],
+    [
+      "c_bytes",
+      "strided_pointer",
+      "c_pointer",
+      "strided_bytes"
+    ]
+  ],
+  "run_mode": 0,
+  "soc": "Ascend310B1",
+  "negative_control": {
+    "incorrect_raw_stride_pointer_rejected": true,
+    "different_logits": 320,
+    "max_abs_logit_error": 11898.9375
+  },
+  "timer_pair_median_us": 0.271,
+  "rows": 43200,
+  "timed_outputs_verified": 43200
+}

@@ -1,0 +1,22 @@
+{
+  "soc": "Ascend310B1",
+  "precision_mode": "must_keep_origin_dtype",
+  "models": {
+    "normalized_f32": {
+      "status": "compiled",
+      "returncode": 0,
+      "compile_seconds": 75.40897415205836,
+      "source_onnx_sha256": "8b08005ff2fa58e92431eef5c4aa72de5cf5f2642109c212bc105709250becb2",
+      "om_sha256": "7850e16620781f44b98aa9082925485cecc960cc71dd2a3efa3c248edbba641c",
+      "error_codes": []
+    },
+    "graph_u8": {
+      "status": "compiled",
+      "returncode": 0,
+      "compile_seconds": 68.83800495206378,
+      "source_onnx_sha256": "61fca042862069a62548737d0d5942474a769e8198383a9f22f00741a31a867b",
+      "om_sha256": "f213ef2b83fb1c31b8ea231d99be6da0fd1d62be3cfffdf1a785d715ca321883",
+      "error_codes": []
+    }
+  }
+}

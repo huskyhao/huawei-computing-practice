@@ -1,0 +1,104 @@
+{
+  "rounds": 9,
+  "repeats": 900,
+  "methods": [
+    "cpu_normalize",
+    "graph_u8",
+    "prepacked_f32"
+  ],
+  "seed": 1109,
+  "warmup_requests": 60,
+  "batch": 32,
+  "python": "3.10.12",
+  "numpy": "1.24.0",
+  "orders": [
+    [
+      "prepacked_f32",
+      "cpu_normalize",
+      "graph_u8"
+    ],
+    [
+      "prepacked_f32",
+      "cpu_normalize",
+      "graph_u8"
+    ],
+    [
+      "graph_u8",
+      "cpu_normalize",
+      "prepacked_f32"
+    ],
+    [
+      "graph_u8",
+      "cpu_normalize",
+      "prepacked_f32"
+    ],
+    [
+      "prepacked_f32",
+      "graph_u8",
+      "cpu_normalize"
+    ],
+    [
+      "graph_u8",
+      "prepacked_f32",
+      "cpu_normalize"
+    ],
+    [
+      "prepacked_f32",
+      "graph_u8",
+      "cpu_normalize"
+    ],
+    [
+      "prepacked_f32",
+      "cpu_normalize",
+      "graph_u8"
+    ],
+    [
+      "prepacked_f32",
+      "cpu_normalize",
+      "graph_u8"
+    ]
+  ],
+  "validation": {
+    "cpu_normalize": {
+      "samples": 360,
+      "correct": 352,
+      "cpu_prediction_agreement": 1.0,
+      "max_abs_error": 2.288818359375e-05,
+      "rmse": 4.298432376779889e-06,
+      "input_bytes": 8192,
+      "om_sha256": "7850e16620781f44b98aa9082925485cecc960cc71dd2a3efa3c248edbba641c"
+    },
+    "graph_u8": {
+      "samples": 360,
+      "correct": 352,
+      "cpu_prediction_agreement": 1.0,
+      "max_abs_error": 2.288818359375e-05,
+      "rmse": 4.298432376779889e-06,
+      "input_bytes": 2048,
+      "om_sha256": "f213ef2b83fb1c31b8ea231d99be6da0fd1d62be3cfffdf1a785d715ca321883"
+    },
+    "prepacked_f32": {
+      "samples": 360,
+      "correct": 352,
+      "cpu_prediction_agreement": 1.0,
+      "max_abs_error": 2.288818359375e-05,
+      "rmse": 4.298432376779889e-06,
+      "input_bytes": 8192,
+      "om_sha256": "7850e16620781f44b98aa9082925485cecc960cc71dd2a3efa3c248edbba641c"
+    }
+  },
+  "timed_outputs_verified": 24300,
+  "script_sha256": "3f1bdf75f3c54fc70a6a0d5998bc6ab5c20891e0515adbf4e628f21751267c8f",
+  "source_hashes": {
+    "weights.npz": "18bb5f78f9a384950cfbe93108cabf66dbf14c612eb16d8ddc1d50f94321cebb",
+    "test_data.npz": "c3ddfc42846a516789b294426374d5dbfed3d8ed6e4b50f8a190657197414165",
+    "normalized_f32.onnx": "8b08005ff2fa58e92431eef5c4aa72de5cf5f2642109c212bc105709250becb2",
+    "graph_u8.onnx": "61fca042862069a62548737d0d5942474a769e8198383a9f22f00741a31a867b"
+  },
+  "precision_mode": "must_keep_origin_dtype",
+  "run_mode": 0,
+  "soc": "Ascend310B1",
+  "graph_vs_cpu_path_max_abs_delta": 0.0,
+  "graph_vs_cpu_path_bitwise_equal": true,
+  "rows": 24300
+}

@@ -1,0 +1,27 @@
+{
+  "soc": "Ascend310B1",
+  "source_onnx_sha256": "8b08005ff2fa58e92431eef5c4aa72de5cf5f2642109c212bc105709250becb2",
+  "modes": {
+    "allow_fp32_to_fp16": {
+      "status": "compiled",
+      "returncode": 0,
+      "compile_seconds": 71.32695384998806,
+      "error_codes": [],
+      "om_sha256": "8bf8d26004a145fd8c0cb2a24a2a00c1e6de4b7c5e20eaa950695437aaedd93b"
+    },
+    "force_fp32": {
+      "status": "compiled",
+      "returncode": 0,
+      "compile_seconds": 71.88917575095547,
+      "error_codes": [],
+      "om_sha256": "e6c38fc1dfecbe568e9c8309e96d6a4c71e8d870e2f939adfb444ab7fc71327a"
+    },
+    "must_keep_origin_dtype": {
+      "status": "compiled",
+      "returncode": 0,
+      "compile_seconds": 75.03067030099919,
+      "error_codes": [],
+      "om_sha256": "c63aaf03080eb3691060bd2fa8236e33a57e193c5457f10e36697521a7f78823"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+-O3 -std=c11 -march=armv8.2-a -mtune=tsv110 -fno-tree-vectorize -fno-tree-slp-vectorize -fno-if-conversion -fno-if-conversion2 -fno-unroll-loops -fno-peel-loops -fno-lto -Wall -Wextra -Werror

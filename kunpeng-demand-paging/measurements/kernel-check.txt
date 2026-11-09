@@ -1,0 +1,1 @@
+PASS: zero read, full writes with seeds 7/11, page touch, sums and non-page-multiple tail under UBSan.

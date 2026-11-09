@@ -1,0 +1,12 @@
+{
+  "processor": "TaiShan-v110",
+  "cpu": 4,
+  "numa_node": 0,
+  "l1d_bytes": 65536,
+  "l1d_ways": 4,
+  "cache_line_bytes": 64,
+  "memory_mapping": "MADV_NOHUGEPAGE",
+  "element": "uint32_t",
+  "max_source_and_destination_mib": 128,
+  "background_load": "shared; raw logs retained privately"
+}

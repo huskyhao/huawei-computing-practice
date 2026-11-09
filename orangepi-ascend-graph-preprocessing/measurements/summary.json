@@ -1,0 +1,150 @@
+{
+  "rows": 24300,
+  "graph_vs_cpu_path_bitwise_equal": true,
+  "configs": [
+    {
+      "method": "cpu_normalize",
+      "count": 8100,
+      "validation": {
+        "samples": 360,
+        "correct": 352,
+        "cpu_prediction_agreement": 1.0,
+        "max_abs_error": 2.288818359375e-05,
+        "rmse": 4.298432376779889e-06,
+        "input_bytes": 8192,
+        "om_sha256": "7850e16620781f44b98aa9082925485cecc960cc71dd2a3efa3c248edbba641c"
+      },
+      "prepare_us": {
+        "p50": 20.854,
+        "p95": 30.709,
+        "min": 19.104,
+        "max": 82.606
+      },
+      "input_copy_us": {
+        "p50": 9.459,
+        "p95": 10.521,
+        "min": 7.875,
+        "max": 31.563
+      },
+      "execute_us": {
+        "p50": 66.355,
+        "p95": 72.16904999999998,
+        "min": 44.605,
+        "max": 194.19
+      },
+      "output_us": {
+        "p50": 11.146,
+        "p95": 11.875,
+        "min": 9.75,
+        "max": 66.23
+      },
+      "complete_us": {
+        "p50": 107.4495,
+        "p95": 120.752,
+        "min": 86.605,
+        "max": 243.753
+      },
+      "paired_cpu_speedup": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "method": "graph_u8",
+      "count": 8100,
+      "validation": {
+        "samples": 360,
+        "correct": 352,
+        "cpu_prediction_agreement": 1.0,
+        "max_abs_error": 2.288818359375e-05,
+        "rmse": 4.298432376779889e-06,
+        "input_bytes": 2048,
+        "om_sha256": "f213ef2b83fb1c31b8ea231d99be6da0fd1d62be3cfffdf1a785d715ca321883"
+      },
+      "prepare_us": {
+        "p50": 2.104,
+        "p95": 2.375,
+        "min": 1.542,
+        "max": 19.604
+      },
+      "input_copy_us": {
+        "p50": 6.875,
+        "p95": 7.584,
+        "min": 5.937,
+        "max": 61.126
+      },
+      "execute_us": {
+        "p50": 63.126,
+        "p95": 68.689,
+        "min": 43.376,
+        "max": 158.69
+      },
+      "output_us": {
+        "p50": 11.458,
+        "p95": 12.25,
+        "min": 10.125,
+        "max": 70.605
+      },
+      "complete_us": {
+        "p50": 83.3035,
+        "p95": 89.814,
+        "min": 63.396,
+        "max": 188.669
+      },
+      "paired_cpu_speedup": {
+        "median": 1.329293438003849,
+        "min": 1.322675813723521,
+        "max": 1.3444656476516847
+      }
+    },
+    {
+      "method": "prepacked_f32",
+      "count": 8100,
+      "validation": {
+        "samples": 360,
+        "correct": 352,
+        "cpu_prediction_agreement": 1.0,
+        "max_abs_error": 2.288818359375e-05,
+        "rmse": 4.298432376779889e-06,
+        "input_bytes": 8192,
+        "om_sha256": "7850e16620781f44b98aa9082925485cecc960cc71dd2a3efa3c248edbba641c"
+      },
+      "prepare_us": {
+        "p50": 0.75,
+        "p95": 0.896,
+        "min": 0.521,
+        "max": 12.313
+      },
+      "input_copy_us": {
+        "p50": 9.3545,
+        "p95": 10.792,
+        "min": 6.875,
+        "max": 66.834
+      },
+      "execute_us": {
+        "p50": 62.626,
+        "p95": 68.626,
+        "min": 42.208,
+        "max": 212.17
+      },
+      "output_us": {
+        "p50": 11.708,
+        "p95": 12.583,
+        "min": 10.563,
+        "max": 32.792
+      },
+      "complete_us": {
+        "p50": 83.595,
+        "p95": 91.231,
+        "min": 63.147,
+        "max": 245.857
+      },
+      "paired_cpu_speedup": {
+        "median": 1.3181546785208829,
+        "min": 1.2974868238179866,
+        "max": 1.3318913316061358
+      }
+    }
+  ]
+}
