@@ -1,0 +1,1 @@
+PASS HWCAP_CRC32 known=cbf43926 offsets=8 lengths=269 kernels=5 outputs=4

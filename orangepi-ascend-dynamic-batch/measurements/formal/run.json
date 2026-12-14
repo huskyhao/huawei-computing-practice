@@ -1,0 +1,148 @@
+{
+  "label": "formal",
+  "rounds": 11,
+  "repeats": 160,
+  "warmup": 32,
+  "python": "3.10.12",
+  "numpy": "1.24.0",
+  "affinity": [
+    2
+  ],
+  "seed": 3101,
+  "pool": 8,
+  "build_sha256": "2d116eed1b864c62c84dad42fc4b07fec0d174b3eb41d7e9370c10a11ab4e0e2",
+  "verified_requests": 36960,
+  "checked": {
+    "dynamic_1": "a64715c1ecb0b10ec4c27af4bb404dbbf95185d39c6f094a1f79e46d5f77fe85",
+    "static_1": "a64715c1ecb0b10ec4c27af4bb404dbbf95185d39c6f094a1f79e46d5f77fe85",
+    "max128_1": "a64715c1ecb0b10ec4c27af4bb404dbbf95185d39c6f094a1f79e46d5f77fe85",
+    "dynamic_16": "b3ffd502ec1128ba88d34408b006312cf81987aa4a2e51db0a2fe2c43a6c5bb4",
+    "static_16": "b3ffd502ec1128ba88d34408b006312cf81987aa4a2e51db0a2fe2c43a6c5bb4",
+    "max128_16": "b3ffd502ec1128ba88d34408b006312cf81987aa4a2e51db0a2fe2c43a6c5bb4",
+    "dynamic_17": "3606cf8992273decac17f8c40d5e7ea941c69641f9c1cb051c0a579a2bf6bb05",
+    "static_17": "3606cf8992273decac17f8c40d5e7ea941c69641f9c1cb051c0a579a2bf6bb05",
+    "max128_17": "3606cf8992273decac17f8c40d5e7ea941c69641f9c1cb051c0a579a2bf6bb05",
+    "split_17": "3606cf8992273decac17f8c40d5e7ea941c69641f9c1cb051c0a579a2bf6bb05",
+    "dynamic_32": "45611e365fc2aacd0e92b96f5830d0a84e8ad91faf2e8a0eff1ed4dc7823debe",
+    "static_32": "45611e365fc2aacd0e92b96f5830d0a84e8ad91faf2e8a0eff1ed4dc7823debe",
+    "max128_32": "45611e365fc2aacd0e92b96f5830d0a84e8ad91faf2e8a0eff1ed4dc7823debe",
+    "dynamic_33": "bddec0939fa2e9dc7116aa567519c47152d8a7e1bd43a5a3a36ceea36c1d0d93",
+    "static_33": "bddec0939fa2e9dc7116aa567519c47152d8a7e1bd43a5a3a36ceea36c1d0d93",
+    "split_33": "bddec0939fa2e9dc7116aa567519c47152d8a7e1bd43a5a3a36ceea36c1d0d93",
+    "dynamic_64": "82228f003be950446c0813bf9b738263dd73746122649f37a0ba78427cf37bbb",
+    "static_64": "82228f003be950446c0813bf9b738263dd73746122649f37a0ba78427cf37bbb",
+    "split_64": "82228f003be950446c0813bf9b738263dd73746122649f37a0ba78427cf37bbb",
+    "dynamic_128": "d9c9ca3edc1c2b3ce66e73302cc0a42844eb1ddc757f05a2fbbfd9b908f38885",
+    "static_128": "d9c9ca3edc1c2b3ce66e73302cc0a42844eb1ddc757f05a2fbbfd9b908f38885"
+  },
+  "scripts": {
+    "plan.py": "7eccef92c3ebd984b01519802d00025c48727149d5e9473a9e6ba8dee7ed6395",
+    "benchmark.py": "ea68353bc3c84696ba7121c5455b6b04ef836c6b480a9752b2445dda57e51cfe"
+  },
+  "run_mode": 0,
+  "soc": "Ascend310B1",
+  "descriptions": {
+    "dynamic": {
+      "input_sizes": [
+        131072,
+        4
+      ],
+      "output_capacity": 65536,
+      "control_index": 1,
+      "data_index": 0,
+      "gears": [
+        1,
+        16,
+        32,
+        128
+      ],
+      "observed_dims": {
+        "1": [
+          1,
+          128
+        ],
+        "16": [
+          16,
+          128
+        ],
+        "32": [
+          32,
+          128
+        ],
+        "128": [
+          128,
+          128
+        ]
+      }
+    },
+    "static1": {
+      "input_sizes": [
+        1024
+      ],
+      "output_capacity": 512,
+      "control_index": null,
+      "data_index": 0,
+      "gears": [
+        1
+      ],
+      "observed_dims": {
+        "1": [
+          1,
+          128
+        ]
+      }
+    },
+    "static16": {
+      "input_sizes": [
+        16384
+      ],
+      "output_capacity": 8192,
+      "control_index": null,
+      "data_index": 0,
+      "gears": [
+        16
+      ],
+      "observed_dims": {
+        "16": [
+          16,
+          128
+        ]
+      }
+    },
+    "static32": {
+      "input_sizes": [
+        32768
+      ],
+      "output_capacity": 16384,
+      "control_index": null,
+      "data_index": 0,
+      "gears": [
+        32
+      ],
+      "observed_dims": {
+        "32": [
+          32,
+          128
+        ]
+      }
+    },
+    "static128": {
+      "input_sizes": [
+        131072
+      ],
+      "output_capacity": 65536,
+      "control_index": null,
+      "data_index": 0,
+      "gears": [
+        128
+      ],
+      "observed_dims": {
+        "128": [
+          128,
+          128
+        ]
+      }
+    }
+  },
+  "requests_sha256": "1902d5cd27d9334166c0b1c7d8ccf38b129b79621d65dcccd5b7af0e35b6c671"
+}

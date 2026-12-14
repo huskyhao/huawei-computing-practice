@@ -1,0 +1,11 @@
+{
+  "title": "昇腾 310B1 动态 Batch 推理中的补零与拆批时延对比",
+  "category": "昇腾",
+  "tags": [
+    "Ascend310B",
+    "CANN",
+    "pyACL",
+    "动态Batch",
+    "推理优化"
+  ]
+}

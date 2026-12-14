@@ -1,0 +1,102 @@
+{
+  "soc": "Ascend310B1",
+  "seed": 310,
+  "gears": [
+    1,
+    16,
+    32,
+    128
+  ],
+  "onnx": "1.16.2",
+  "numpy": "1.24.0",
+  "onnx_sha256": "07a7e0d2b9481e89ea1b558e1ed8bc831c869cadcc6153c68e254607a941db95",
+  "onnx_checked_rows": 177,
+  "models": {
+    "dynamic": {
+      "command": [
+        "atc",
+        "--framework=5",
+        "--model=models/net.onnx",
+        "--output=models/dynamic",
+        "--soc_version=Ascend310B1",
+        "--input_format=ND",
+        "--input_shape=x:-1,256",
+        "--precision_mode=must_keep_origin_dtype",
+        "--log=error",
+        "--dynamic_batch_size=1,16,32,128"
+      ],
+      "seconds": 74.46723776403815,
+      "returncode": 0,
+      "sha256": "d4e3776c8f7559b509383eb15e2df49b8da0e00bf287d6398174df3fcb1f8f92",
+      "bytes": 881004
+    },
+    "static1": {
+      "command": [
+        "atc",
+        "--framework=5",
+        "--model=models/net.onnx",
+        "--output=models/static1",
+        "--soc_version=Ascend310B1",
+        "--input_format=ND",
+        "--input_shape=x:1,256",
+        "--precision_mode=must_keep_origin_dtype",
+        "--log=error"
+      ],
+      "seconds": 75.585578513972,
+      "returncode": 0,
+      "sha256": "ff109f99881cf7c9c80c7f58ae72b5efa09db42d652ddb075d692b30fda8c61b",
+      "bytes": 807279
+    },
+    "static16": {
+      "command": [
+        "atc",
+        "--framework=5",
+        "--model=models/net.onnx",
+        "--output=models/static16",
+        "--soc_version=Ascend310B1",
+        "--input_format=ND",
+        "--input_shape=x:16,256",
+        "--precision_mode=must_keep_origin_dtype",
+        "--log=error"
+      ],
+      "seconds": 76.22145804396132,
+      "returncode": 0,
+      "sha256": "9a6befd038cdffc16d5d24ac76f281a6e297a51b58a654a22f6468251120e094",
+      "bytes": 807277
+    },
+    "static32": {
+      "command": [
+        "atc",
+        "--framework=5",
+        "--model=models/net.onnx",
+        "--output=models/static32",
+        "--soc_version=Ascend310B1",
+        "--input_format=ND",
+        "--input_shape=x:32,256",
+        "--precision_mode=must_keep_origin_dtype",
+        "--log=error"
+      ],
+      "seconds": 75.13389019400347,
+      "returncode": 0,
+      "sha256": "b35d256bf4e606fe043824f0da5a7d75db3e6831f9fed75ee6a90656811e2bce",
+      "bytes": 807415
+    },
+    "static128": {
+      "command": [
+        "atc",
+        "--framework=5",
+        "--model=models/net.onnx",
+        "--output=models/static128",
+        "--soc_version=Ascend310B1",
+        "--input_format=ND",
+        "--input_shape=x:128,256",
+        "--precision_mode=must_keep_origin_dtype",
+        "--log=error"
+      ],
+      "seconds": 75.11832357902313,
+      "returncode": 0,
+      "sha256": "5ec9a22b64d098149f9029b2a455b348aa257105edb316d5991d56a6c3f3d421",
+      "bytes": 807737
+    }
+  }
+}

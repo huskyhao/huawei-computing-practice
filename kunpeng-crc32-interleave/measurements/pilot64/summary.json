@@ -1,0 +1,73 @@
+{
+  "batches": 2,
+  "packets_checked": 8,
+  "page_queries": 4,
+  "counters": {
+    "minor": 0,
+    "major": 0,
+    "voluntary": 0,
+    "involuntary": 0
+  },
+  "instruction_counts": {
+    "serial4": {
+      "crc32x": 32,
+      "crc32b": 0
+    },
+    "interleave4": {
+      "crc32x": 32,
+      "crc32b": 0
+    }
+  },
+  "lengths": {
+    "64": {
+      "crc": [
+        "ab9371bb",
+        "e016b03c",
+        "696dcd91",
+        "d0ea5aae"
+      ],
+      "throughput": {
+        "serial4": {
+          "wall": {
+            "min": 20.145552,
+            "median": 20.145552,
+            "max": 20.145552
+          },
+          "cpu": {
+            "min": 19.927328,
+            "median": 19.927328,
+            "max": 19.927328
+          }
+        },
+        "interleave4": {
+          "wall": {
+            "min": 19.26821,
+            "median": 19.26821,
+            "max": 19.26821
+          },
+          "cpu": {
+            "min": 19.016612,
+            "median": 19.016612,
+            "max": 19.016612
+          }
+        }
+      },
+      "paired": {
+        "interleave4/serial4": {
+          "wall": {
+            "min": 0.95645,
+            "median": 0.95645,
+            "max": 0.95645,
+            "wins": 0
+          },
+          "cpu": {
+            "min": 0.954298,
+            "median": 0.954298,
+            "max": 0.954298,
+            "wins": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,603 @@
+{
+  "batches": 220,
+  "packets_checked": 880,
+  "page_queries": 440,
+  "counters": {
+    "minor": 0,
+    "major": 0,
+    "voluntary": 0,
+    "involuntary": 67
+  },
+  "instruction_counts": {
+    "byte_table": {
+      "crc32x": 0,
+      "crc32b": 0
+    },
+    "hw_byte": {
+      "crc32x": 0,
+      "crc32b": 1
+    },
+    "hw_word": {
+      "crc32x": 1,
+      "crc32b": 7
+    },
+    "serial4": {
+      "crc32x": 7,
+      "crc32b": 7
+    },
+    "interleave4": {
+      "crc32x": 4,
+      "crc32b": 31
+    }
+  },
+  "lengths": {
+    "64": {
+      "crc": [
+        "ab9371bb",
+        "e016b03c",
+        "696dcd91",
+        "d0ea5aae"
+      ],
+      "throughput": {
+        "byte_table": {
+          "wall": {
+            "min": 0.335661,
+            "median": 0.336356,
+            "max": 0.340536
+          },
+          "cpu": {
+            "min": 0.336574,
+            "median": 0.337131,
+            "max": 0.341239
+          }
+        },
+        "hw_byte": {
+          "wall": {
+            "min": 1.860264,
+            "median": 1.871352,
+            "max": 1.872538
+          },
+          "cpu": {
+            "min": 1.866466,
+            "median": 1.874104,
+            "max": 1.87472
+          }
+        },
+        "hw_word": {
+          "wall": {
+            "min": 9.559558,
+            "median": 9.633026,
+            "max": 9.999145
+          },
+          "cpu": {
+            "min": 9.642328,
+            "median": 9.644046,
+            "max": 10.013648
+          }
+        },
+        "serial4": {
+          "wall": {
+            "min": 3.891863,
+            "median": 3.940418,
+            "max": 4.821822
+          },
+          "cpu": {
+            "min": 3.914674,
+            "median": 3.946652,
+            "max": 4.827038
+          }
+        },
+        "interleave4": {
+          "wall": {
+            "min": 15.600255,
+            "median": 15.830848,
+            "max": 16.217392
+          },
+          "cpu": {
+            "min": 15.661053,
+            "median": 15.859881,
+            "max": 16.245029
+          }
+        }
+      },
+      "paired": {
+        "interleave4/serial4": {
+          "wall": {
+            "min": 3.263153,
+            "median": 4.014329,
+            "max": 4.114986,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 3.265768,
+            "median": 4.008425,
+            "max": 4.116271,
+            "wins": 11
+          }
+        },
+        "serial4/hw_word": {
+          "wall": {
+            "min": 0.38922,
+            "median": 0.409811,
+            "max": 0.500659,
+            "wins": 0
+          },
+          "cpu": {
+            "min": 0.393738,
+            "median": 0.409266,
+            "max": 0.50056,
+            "wins": 0
+          }
+        },
+        "interleave4/hw_word": {
+          "wall": {
+            "min": 1.580015,
+            "median": 1.643209,
+            "max": 1.686367,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 1.581554,
+            "median": 1.644526,
+            "max": 1.68451,
+            "wins": 11
+          }
+        },
+        "hw_word/hw_byte": {
+          "wall": {
+            "min": 5.105432,
+            "median": 5.148379,
+            "max": 5.347075,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 5.143415,
+            "median": 5.146393,
+            "max": 5.345394,
+            "wins": 11
+          }
+        },
+        "hw_byte/byte_table": {
+          "wall": {
+            "min": 5.465078,
+            "median": 5.561405,
+            "max": 5.577208,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 5.469677,
+            "median": 5.560736,
+            "max": 5.570012,
+            "wins": 11
+          }
+        }
+      }
+    },
+    "1500": {
+      "crc": [
+        "5f100033",
+        "2e1137e1",
+        "ede8c269",
+        "4fd611db"
+      ],
+      "throughput": {
+        "byte_table": {
+          "wall": {
+            "min": 0.28605,
+            "median": 0.286501,
+            "max": 0.289998
+          },
+          "cpu": {
+            "min": 0.286882,
+            "median": 0.286908,
+            "max": 0.290431
+          }
+        },
+        "hw_byte": {
+          "wall": {
+            "min": 2.043718,
+            "median": 2.047845,
+            "max": 2.050144
+          },
+          "cpu": {
+            "min": 2.047427,
+            "median": 2.050695,
+            "max": 2.051788
+          }
+        },
+        "hw_word": {
+          "wall": {
+            "min": 13.813945,
+            "median": 13.887877,
+            "max": 13.987227
+          },
+          "cpu": {
+            "min": 13.814229,
+            "median": 13.91639,
+            "max": 14.040902
+          }
+        },
+        "serial4": {
+          "wall": {
+            "min": 12.698413,
+            "median": 15.056881,
+            "max": 15.475801
+          },
+          "cpu": {
+            "min": 12.695818,
+            "median": 15.093457,
+            "max": 15.472375
+          }
+        },
+        "interleave4": {
+          "wall": {
+            "min": 17.392476,
+            "median": 17.967131,
+            "max": 18.22082
+          },
+          "cpu": {
+            "min": 17.750033,
+            "median": 17.981093,
+            "max": 18.216072
+          }
+        }
+      },
+      "paired": {
+        "interleave4/serial4": {
+          "wall": {
+            "min": 1.146155,
+            "median": 1.189811,
+            "max": 1.418954,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 1.160127,
+            "median": 1.185234,
+            "max": 1.422475,
+            "wins": 11
+          }
+        },
+        "serial4/hw_word": {
+          "wall": {
+            "min": 0.914288,
+            "median": 1.085199,
+            "max": 1.113379,
+            "wins": 8
+          },
+          "cpu": {
+            "min": 0.911929,
+            "median": 1.083796,
+            "max": 1.11121,
+            "wins": 8
+          }
+        },
+        "interleave4/hw_word": {
+          "wall": {
+            "min": 1.247036,
+            "median": 1.289963,
+            "max": 1.307957,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 1.276434,
+            "median": 1.289513,
+            "max": 1.313571,
+            "wins": 11
+          }
+        },
+        "hw_word/hw_byte": {
+          "wall": {
+            "min": 6.750314,
+            "median": 6.779936,
+            "max": 6.827899,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 6.739172,
+            "median": 6.786228,
+            "max": 6.846032,
+            "wins": 11
+          }
+        },
+        "hw_byte/byte_table": {
+          "wall": {
+            "min": 7.061651,
+            "median": 7.147493,
+            "max": 7.161484,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 7.060914,
+            "median": 7.145239,
+            "max": 7.151379,
+            "wins": 11
+          }
+        }
+      }
+    },
+    "4096": {
+      "crc": [
+        "974c2e4a",
+        "78164c9e",
+        "257ceb92",
+        "74008351"
+      ],
+      "throughput": {
+        "byte_table": {
+          "wall": {
+            "min": 0.285,
+            "median": 0.28831,
+            "max": 0.289095
+          },
+          "cpu": {
+            "min": 0.285714,
+            "median": 0.288886,
+            "max": 0.289417
+          }
+        },
+        "hw_byte": {
+          "wall": {
+            "min": 2.060162,
+            "median": 2.065581,
+            "max": 2.067057
+          },
+          "cpu": {
+            "min": 2.067084,
+            "median": 2.068735,
+            "max": 2.069053
+          }
+        },
+        "hw_word": {
+          "wall": {
+            "min": 15.447496,
+            "median": 15.689025,
+            "max": 15.87669
+          },
+          "cpu": {
+            "min": 15.662734,
+            "median": 15.686238,
+            "max": 15.909662
+          }
+        },
+        "serial4": {
+          "wall": {
+            "min": 19.711465,
+            "median": 20.538039,
+            "max": 20.538542
+          },
+          "cpu": {
+            "min": 19.705677,
+            "median": 20.531504,
+            "max": 20.565354
+          }
+        },
+        "interleave4": {
+          "wall": {
+            "min": 19.893775,
+            "median": 19.983939,
+            "max": 20.11114
+          },
+          "cpu": {
+            "min": 19.941777,
+            "median": 20.033932,
+            "max": 20.153417
+          }
+        }
+      },
+      "paired": {
+        "interleave4/serial4": {
+          "wall": {
+            "min": 0.969976,
+            "median": 0.976406,
+            "max": 1.017197,
+            "wins": 1
+          },
+          "cpu": {
+            "min": 0.971182,
+            "median": 0.976058,
+            "max": 1.017186,
+            "wins": 1
+          }
+        },
+        "serial4/hw_word": {
+          "wall": {
+            "min": 1.258941,
+            "median": 1.309028,
+            "max": 1.325466,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 1.256387,
+            "median": 1.308782,
+            "max": 1.310458,
+            "wins": 11
+          }
+        },
+        "interleave4/hw_word": {
+          "wall": {
+            "min": 1.258127,
+            "median": 1.276028,
+            "max": 1.294193,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 1.255161,
+            "median": 1.27745,
+            "max": 1.283774,
+            "wins": 11
+          }
+        },
+        "hw_word/hw_byte": {
+          "wall": {
+            "min": 7.473423,
+            "median": 7.590243,
+            "max": 7.683005,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 7.570002,
+            "median": 7.586064,
+            "max": 7.690526,
+            "wins": 11
+          }
+        },
+        "hw_byte/byte_table": {
+          "wall": {
+            "min": 7.13838,
+            "median": 7.164437,
+            "max": 7.250758,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 7.144603,
+            "median": 7.161948,
+            "max": 7.24157,
+            "wins": 11
+          }
+        }
+      }
+    },
+    "65536": {
+      "crc": [
+        "3450f767",
+        "313c74fe",
+        "71d414ed",
+        "8194f778"
+      ],
+      "throughput": {
+        "byte_table": {
+          "wall": {
+            "min": 0.284501,
+            "median": 0.285898,
+            "max": 0.287976
+          },
+          "cpu": {
+            "min": 0.285322,
+            "median": 0.286407,
+            "max": 0.288625
+          }
+        },
+        "hw_byte": {
+          "wall": {
+            "min": 2.061278,
+            "median": 2.066237,
+            "max": 2.067788
+          },
+          "cpu": {
+            "min": 2.067857,
+            "median": 2.069664,
+            "max": 2.069875
+          }
+        },
+        "hw_word": {
+          "wall": {
+            "min": 13.858081,
+            "median": 14.838558,
+            "max": 14.911755
+          },
+          "cpu": {
+            "min": 13.855048,
+            "median": 14.863272,
+            "max": 14.908112
+          }
+        },
+        "serial4": {
+          "wall": {
+            "min": 17.130096,
+            "median": 17.188009,
+            "max": 17.384905
+          },
+          "cpu": {
+            "min": 17.131145,
+            "median": 17.221973,
+            "max": 17.376713
+          }
+        },
+        "interleave4": {
+          "wall": {
+            "min": 16.003068,
+            "median": 16.052832,
+            "max": 16.060977
+          },
+          "cpu": {
+            "min": 16.031357,
+            "median": 16.046614,
+            "max": 16.055597
+          }
+        }
+      },
+      "paired": {
+        "interleave4/serial4": {
+          "wall": {
+            "min": 0.923431,
+            "median": 0.933714,
+            "max": 0.937588,
+            "wins": 0
+          },
+          "cpu": {
+            "min": 0.923543,
+            "median": 0.932061,
+            "max": 0.936858,
+            "wins": 0
+          }
+        },
+        "serial4/hw_word": {
+          "wall": {
+            "min": 1.151636,
+            "median": 1.15909,
+            "max": 1.239279,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 1.153117,
+            "median": 1.159381,
+            "max": 1.239157,
+            "wins": 11
+          }
+        },
+        "interleave4/hw_word": {
+          "wall": {
+            "min": 1.076316,
+            "median": 1.081064,
+            "max": 1.155019,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 1.076239,
+            "median": 1.079899,
+            "max": 1.157165,
+            "wins": 11
+          }
+        },
+        "hw_word/hw_byte": {
+          "wall": {
+            "min": 6.711348,
+            "median": 7.18676,
+            "max": 7.216865,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 6.698557,
+            "median": 7.185443,
+            "max": 7.202448,
+            "wins": 11
+          }
+        },
+        "hw_byte/byte_table": {
+          "wall": {
+            "min": 7.162154,
+            "median": 7.222412,
+            "max": 7.262668,
+            "wins": 11
+          },
+          "cpu": {
+            "min": 7.164986,
+            "median": 7.221752,
+            "max": 7.254501,
+            "wins": 11
+          }
+        }
+      }
+    }
+  }
+}

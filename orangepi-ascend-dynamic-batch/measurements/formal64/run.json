@@ -1,0 +1,34 @@
+{
+  "label": "formal64",
+  "reference": "formal",
+  "rounds": 11,
+  "repeats": 160,
+  "warmup": 32,
+  "check": false,
+  "affinity": [
+    2
+  ],
+  "seed": 3101,
+  "checked": {
+    "four_128_33": "bddec0939fa2e9dc7116aa567519c47152d8a7e1bd43a5a3a36ceea36c1d0d93",
+    "five_128_33": "bddec0939fa2e9dc7116aa567519c47152d8a7e1bd43a5a3a36ceea36c1d0d93",
+    "five_64_33": "bddec0939fa2e9dc7116aa567519c47152d8a7e1bd43a5a3a36ceea36c1d0d93",
+    "four_128_64": "82228f003be950446c0813bf9b738263dd73746122649f37a0ba78427cf37bbb",
+    "five_128_64": "82228f003be950446c0813bf9b738263dd73746122649f37a0ba78427cf37bbb",
+    "five_64_64": "82228f003be950446c0813bf9b738263dd73746122649f37a0ba78427cf37bbb"
+  },
+  "profiles": [
+    1,
+    16,
+    32,
+    64,
+    128
+  ],
+  "verified_requests": 10560,
+  "script": "691a0b771b8b6bda01746a3b09247699016fb60f8c664574a978a564200ab1b2",
+  "models": [
+    "d4e3776c8f7559b509383eb15e2df49b8da0e00bf287d6398174df3fcb1f8f92",
+    "405b0b670d9c9c218670796039c566733e79301e8be102b4ca2bd4af9dde3219"
+  ],
+  "requests_sha256": "6e2c52750e79b0504c39e9aa7b94aa5cc0fdc9a899fd3cb0ea00c562b9664069"
+}

@@ -22,6 +22,8 @@
 | 昇腾 Ascend310B1 / Orange Pi AIpro | 跨 Stream Event 依赖、主机屏障与回收成本 | [技术博客](orangepi-ascend-event-dependency/blog.md) | [项目说明](orangepi-ascend-event-dependency/README.md) |
 | 昇腾 Ascend310B1 / Orange Pi AIpro | CPU 归一化、uint8 输入与 ONNX 图内预处理 | [技术博客](orangepi-ascend-graph-preprocessing/blog.md) | [项目说明](orangepi-ascend-graph-preprocessing/README.md) |
 | 鲲鹏 TaiShan-v110 | 匿名内存需求分页、可写预填充与阶段缺页 | [技术博客](kunpeng-demand-paging/blog.md) | [项目说明](kunpeng-demand-paging/README.md) |
+| 昇腾 Ascend310B1 / Orange Pi AIpro | 动态 batch 档位、补零与拆批 | [技术博客](orangepi-ascend-dynamic-batch/blog.md) | [项目说明](orangepi-ascend-dynamic-batch/README.md) |
+| 鲲鹏 TaiShan-v110 | CRC32 指令、四包交错与定长循环展开 | [技术博客](kunpeng-crc32-interleave/blog.md) | [项目说明](kunpeng-crc32-interleave/README.md) |
 
 这些结果来自具体软硬件和受控微基准，各篇正文记录了计时范围、异常结果与适用边界。
 
@@ -38,6 +40,7 @@ huawei-computing-practice/
 ├── kunpeng-atomic-memory-order/
 ├── kunpeng-branch-patterns/
 ├── kunpeng-demand-paging/
+├── kunpeng-crc32-interleave/
 ├── orangepi-ascend-onnx-om-lab/
 ├── orangepi-ascend-async-streams/
 ├── orangepi-ascend-resource-reuse/
@@ -45,7 +48,8 @@ huawei-computing-practice/
 ├── orangepi-ascend-memcpy-synchronization/
 ├── orangepi-ascend-precision-modes/
 ├── orangepi-ascend-event-dependency/
-└── orangepi-ascend-graph-preprocessing/
+├── orangepi-ascend-graph-preprocessing/
+└── orangepi-ascend-dynamic-batch/
 ```
 
 各项目都是普通目录，一次克隆即可获取完整公开内容：
@@ -76,3 +80,5 @@ cd huawei-computing-practice
 Event 依赖实验保留 2160 个正式窗口、4320 次链内复制及两种完成边界；分支模式实验保留 144 条批次、288 次页面位置查询、精确求和与实际 tbz/umaddl 汇编。分类标签均随 metadata.json 交付。
 
 图内预处理实验保留同一权重的两次独立编译、24,300 条逐请求计时和跨路径数值一致性证据；需求分页实验保留 162 条独立映射记录、阶段缺页与精确 VMA 驻留量、162 次全页位置查询及独立内核检查。两项均附本地可复核统计和分类标签。
+
+动态 Batch 实验保留 47,520 条正式请求，比较补零、拆批与增加 64 档。鲲鹏 CRC32 实验保留 242 批正式计时、968 个校验结果和两组反汇编，可独立复核通用与定长代码的差异。

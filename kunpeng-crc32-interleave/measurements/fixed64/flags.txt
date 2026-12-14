@@ -1,0 +1,1 @@
+-O3 -std=c11 -march=armv8.2-a+crc -mtune=tsv110 -fno-lto -Wall -Wextra -Werror

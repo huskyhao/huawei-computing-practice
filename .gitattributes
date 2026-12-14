@@ -1,10 +1,12 @@
 # Preserve exact source/data bytes covered by experiment SHA-256 manifests.
 kunpeng-atomic-memory-order/** -text
 kunpeng-branch-patterns/** -text
+kunpeng-crc32-interleave/** -text
 kunpeng-demand-paging/** -text
 kunpeng-memory-level-parallelism/** -text
 kunpeng-transpose-blocking/** -text
 orangepi-ascend-event-dependency/** -text
+orangepi-ascend-dynamic-batch/** -text
 orangepi-ascend-graph-preprocessing/** -text
 orangepi-ascend-input-layout/** -text
 orangepi-ascend-memcpy-synchronization/** -text

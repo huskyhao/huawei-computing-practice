@@ -1,0 +1,20 @@
+{
+  "command": [
+    "atc",
+    "--framework=5",
+    "--model=models/net.onnx",
+    "--output=models/plus64",
+    "--soc_version=Ascend310B1",
+    "--input_format=ND",
+    "--input_shape=x:-1,256",
+    "--precision_mode=must_keep_origin_dtype",
+    "--log=error",
+    "--dynamic_batch_size=1,16,32,64,128"
+  ],
+  "seconds": 66.80208765598945,
+  "returncode": 0,
+  "onnx_sha256": "07a7e0d2b9481e89ea1b558e1ed8bc831c869cadcc6153c68e254607a941db95",
+  "soc": "Ascend310B1",
+  "sha256": "405b0b670d9c9c218670796039c566733e79301e8be102b4ca2bd4af9dde3219",
+  "bytes": 899488
+}
