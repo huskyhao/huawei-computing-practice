@@ -1,0 +1,3 @@
+base: -O3 -std=c11 -march=armv8.2-a -mtune=tsv110 -fno-lto -Wall -Wextra -Werror
+scalar: -fno-tree-loop-vectorize -fno-tree-slp-vectorize
+auto: -ftree-loop-vectorize -ftree-slp-vectorize

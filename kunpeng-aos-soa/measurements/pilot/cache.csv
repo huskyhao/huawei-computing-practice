@@ -1,0 +1,4 @@
+1,Data,64K,64,4
+1,Instruction,64K,64,4
+2,Unified,512K,64,4
+3,Unified,49152K,128,0-23

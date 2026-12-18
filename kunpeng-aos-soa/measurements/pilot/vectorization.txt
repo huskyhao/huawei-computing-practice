@@ -1,0 +1,4 @@
+src/kernels.c:22:1: optimized: loop vectorized using 8 byte vectors
+src/kernels.c:23:1: optimized: loop vectorized using 16 byte vectors
+src/kernels.c:24:1: optimized: loop vectorized using 16 byte vectors
+src/kernels.c:28:1: optimized: loop vectorized using 16 byte vectors

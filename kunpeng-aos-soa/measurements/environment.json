@@ -1,0 +1,23 @@
+{
+  "platform": "HiSilicon TaiShan-v110",
+  "cpu_count": 96,
+  "cpu": 4,
+  "numa_node": 0,
+  "page_bytes": 4096,
+  "os": "NixOS 26.05",
+  "kernel": "Linux 6.12.111 aarch64",
+  "gcc": "14.3.0",
+  "binutils": "2.44",
+  "numactl": "2.0.18",
+  "python": "3.12.10",
+  "loadavg_1min_before_after": {
+    "formal": [
+      10.1,
+      9.98
+    ],
+    "order": [
+      26.13,
+      26.36
+    ]
+  }
+}

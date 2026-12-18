@@ -1,0 +1,2 @@
+PASS lengths=23 kernels=16 independent_element_and_sum_checks
+PASS preflight rows=4096,4194304 kernels=16

@@ -1,0 +1,109 @@
+{
+  "label": "control",
+  "rounds": 11,
+  "repeats": 300,
+  "warmup": 36,
+  "outer_only": true,
+  "python": "3.10.12",
+  "numpy": "1.24.0",
+  "onnx": "1.16.2",
+  "affinity": [
+    2
+  ],
+  "pool": 12,
+  "input_seed": 31011,
+  "order_seed": 31012,
+  "build_sha256": "4d56d233971be408614d8fe33f4156b78b8ab5074933de54baab1685a08c107e",
+  "scripts": {
+    "benchmark.py": "e88c23cf61d7656a5096c005689b21860cec46e401f1c81f2d95950394962dd7",
+    "plan.py": "106eb010349c83fbd2a3c01add9a1cce4af416baf6549b36214e45ccb09c4b78"
+  },
+  "run_mode": 0,
+  "soc": "Ascend310B1",
+  "descriptors": {
+    "front": {
+      "input": {
+        "shape": [
+          64,
+          128
+        ],
+        "bytes": 32768,
+        "dtype": 0,
+        "format": 2
+      },
+      "output": {
+        "shape": [
+          64,
+          1024
+        ],
+        "bytes": 262144,
+        "dtype": 0,
+        "format": 2
+      }
+    },
+    "back": {
+      "input": {
+        "shape": [
+          64,
+          1024
+        ],
+        "bytes": 262144,
+        "dtype": 0,
+        "format": 2
+      },
+      "output": {
+        "shape": [
+          64,
+          64
+        ],
+        "bytes": 16384,
+        "dtype": 0,
+        "format": 2
+      }
+    },
+    "full": {
+      "input": {
+        "shape": [
+          64,
+          128
+        ],
+        "bytes": 32768,
+        "dtype": 0,
+        "format": 2
+      },
+      "output": {
+        "shape": [
+          64,
+          64
+        ],
+        "bytes": 16384,
+        "dtype": 0,
+        "format": 2
+      }
+    }
+  },
+  "buffers": {
+    "shared_address": true,
+    "separate_address": true,
+    "distinct_descriptors": true
+  },
+  "validation": {
+    "python_bytes": {
+      "final_sha256": "b5d6d0f68c05a90a9cc5f4d6554d95def73373d4801befff236d76874e942527",
+      "intermediate_sha256": "0eef863d2efd6a3067bd970db898978987bf4b5cd9fb5372769df518f02d9f47"
+    },
+    "d2d": {
+      "final_sha256": "b5d6d0f68c05a90a9cc5f4d6554d95def73373d4801befff236d76874e942527",
+      "intermediate_sha256": "0eef863d2efd6a3067bd970db898978987bf4b5cd9fb5372769df518f02d9f47"
+    },
+    "shared": {
+      "final_sha256": "b5d6d0f68c05a90a9cc5f4d6554d95def73373d4801befff236d76874e942527",
+      "intermediate_sha256": "0eef863d2efd6a3067bd970db898978987bf4b5cd9fb5372769df518f02d9f47"
+    },
+    "merged": {
+      "final_sha256": "b5d6d0f68c05a90a9cc5f4d6554d95def73373d4801befff236d76874e942527"
+    }
+  },
+  "verified_requests": 13200,
+  "requests_sha256": "1a483a305d1af544243404642d210ca06ddc7fb6e322d99a814752e2b48027ef"
+}

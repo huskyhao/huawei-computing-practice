@@ -1,0 +1,66 @@
+{
+  "soc": "Ascend310B1",
+  "onnx": "1.16.2",
+  "numpy": "1.24.0",
+  "seed": 31010,
+  "build_script": "091e679dd793a2df0c0d66396d5fb63af236d6b419dcb74809ce989ff1c0b361",
+  "models": {
+    "front": {
+      "onnx_sha256": "a14cab3e1f59ff2bc78b54c9901f42b8f6f63c5ea03686867faebb45d28b3166",
+      "reference_elements": 65536,
+      "command": [
+        "atc",
+        "--framework=5",
+        "--model=models/front.onnx",
+        "--output=models/front",
+        "--soc_version=Ascend310B1",
+        "--input_format=ND",
+        "--input_shape=x:64,128",
+        "--precision_mode=must_keep_origin_dtype",
+        "--log=error"
+      ],
+      "seconds": 85.90067640697816,
+      "returncode": 0,
+      "om_sha256": "0d3ba721b3cbd14b3151b22c125387b40d5f1f64f2e2027066cc66971fed7271",
+      "bytes": 538042
+    },
+    "back": {
+      "onnx_sha256": "2fa6aae3197d725d4a05a5664b8ed5e4b53d5603a8f2d00ce61c0d2194780672",
+      "reference_elements": 4096,
+      "command": [
+        "atc",
+        "--framework=5",
+        "--model=models/back.onnx",
+        "--output=models/back",
+        "--soc_version=Ascend310B1",
+        "--input_format=ND",
+        "--input_shape=h:64,1024",
+        "--precision_mode=must_keep_origin_dtype",
+        "--log=error"
+      ],
+      "seconds": 65.67489957198268,
+      "returncode": 0,
+      "om_sha256": "5bd0016894b00f1eb14dfd648fea168e0baac04ee47fc838e98746db0ce678a9",
+      "bytes": 274961
+    },
+    "full": {
+      "onnx_sha256": "316c6da5b2a8dbe6804fad937027069f6b049fcb0cb0154e81326b72ebb5737f",
+      "reference_elements": 4096,
+      "command": [
+        "atc",
+        "--framework=5",
+        "--model=models/full.onnx",
+        "--output=models/full",
+        "--soc_version=Ascend310B1",
+        "--input_format=ND",
+        "--input_shape=x:64,128",
+        "--precision_mode=must_keep_origin_dtype",
+        "--log=error"
+      ],
+      "seconds": 75.71729202399729,
+      "returncode": 0,
+      "om_sha256": "19a5c09fbdfe70ab2d20313c5df2fb37bd83b93d328a43efd12309dde4113fc7",
+      "bytes": 807059
+    }
+  }
+}
