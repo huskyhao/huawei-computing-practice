@@ -1,0 +1,44 @@
+[
+  {
+    "file": "r00-1-short.wav",
+    "digest": "b267ac968d906cb8b92e172182588fc846cdb13ae09e71379660ad03127832f8",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r00-8-short.wav",
+    "digest": "b267ac968d906cb8b92e172182588fc846cdb13ae09e71379660ad03127832f8",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r01-1-short.wav",
+    "digest": "730af2ac9be8acafcc9c4f7ddde7715f3391a4553bda1a49541467372a965952",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r01-8-short.wav",
+    "digest": "730af2ac9be8acafcc9c4f7ddde7715f3391a4553bda1a49541467372a965952",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r02-1-short.wav",
+    "digest": "c4b9225777cd0caf2a7983d7ae2574a4c1a1f3045d68aa717b6d7c5190bc4726",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r02-8-short.wav",
+    "digest": "c4b9225777cd0caf2a7983d7ae2574a4c1a1f3045d68aa717b6d7c5190bc4726",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  }
+]

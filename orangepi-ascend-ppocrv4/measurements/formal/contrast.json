@@ -1,0 +1,37 @@
+{
+  "160": {
+    "changed": [],
+    "path_changes": 0,
+    "text_changes": 0,
+    "worst_id": "18_small",
+    "max_diff": 0.032172560691833496,
+    "peak": {
+      "step": 15,
+      "index": 27,
+      "char": "8",
+      "cpu": 0.6860891580581665,
+      "npu": 0.71826171875
+    }
+  },
+  "320": {
+    "changed": [
+      {
+        "id": "11_small",
+        "step": 14,
+        "cpu": "7",
+        "npu": ""
+      }
+    ],
+    "path_changes": 1,
+    "text_changes": 0,
+    "worst_id": "11_small",
+    "max_diff": 0.8864044547080994,
+    "peak": {
+      "step": 14,
+      "index": 0,
+      "char": "",
+      "cpu": 0.05353696271777153,
+      "npu": 0.93994140625
+    }
+  }
+}

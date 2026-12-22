@@ -1,0 +1,16 @@
+# Local runtime files for the two deployment guides.
+**/__pycache__/
+*.pyc
+**/.venv/
+**/.uv-cache/
+**/.deps/
+/orangepi-ascend-ppocrv4/logs/
+/orangepi-ascend-ppocrv4/models/
+/orangepi-ascend-ppocrv4/kernel_meta/
+/orangepi-ascend-ppocrv4/measurements/*/scores.npz
+/kunpeng-kokoro-tts/logs/
+/kunpeng-kokoro-tts/.profile-runtime/
+/kunpeng-kokoro-tts/measurements/*/trace-*.json
+/kunpeng-kokoro-tts/measurements/*/*.log
+/kunpeng-kokoro-tts/models/
+/kunpeng-kokoro-tts/measurements/*/*.wav

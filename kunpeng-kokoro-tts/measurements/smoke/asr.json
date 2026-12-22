@@ -1,0 +1,16 @@
+[
+  {
+    "file": "long.wav",
+    "digest": "4945631869677702ea10af2481536c6e348ba3659237aabbca9794406f317d59",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "short.wav",
+    "digest": "e7b8dc47c58ce43e3c096020599dd2fc48a30c93f52f8c9a7d3639287d3c4346",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  }
+]

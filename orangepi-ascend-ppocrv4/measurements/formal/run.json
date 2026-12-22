@@ -1,0 +1,83 @@
+{
+  "python": "3.10.12",
+  "numpy": "1.24.0",
+  "pillow": "11.3.0",
+  "ort": "1.18.1",
+  "affinity": [
+    0,
+    1,
+    2
+  ],
+  "seed": 473109,
+  "args": {
+    "label": "formal",
+    "pilot": false,
+    "rounds": 9,
+    "warmup": 12
+  },
+  "index_sha256": "a9a103ea148f9b6fcc25d049176d337ebe9447cd5a8cb250fde872b94e2c5c9d",
+  "build_sha256": "4004b29904de51bf1895ff53af1fc01933bba58f344508252b9f887c3f2680af",
+  "scripts": {
+    "bench.py": "1a5881dd61f61f7f669b60993cb8ed9deb3ff2058b5f20be8ac80f6529e690d9",
+    "device.py": "8b1d791c5f9bbecf2ae7d9fe115d568bf0257226c7df5ce5944fae19cd850fe4",
+    "plan.py": "fc4ed1ab2c720d639e38cb0141524199639b85c8a5a27c35610291fb60ee1110"
+  },
+  "loads_ns": {
+    "cpu1": 219062685,
+    "cpu3": 232303320,
+    "acl_init": 1014897579,
+    "om160": 335720634,
+    "om320": 166758737
+  },
+  "descriptors": {
+    "160": {
+      "input": [
+        1,
+        3,
+        48,
+        160
+      ],
+      "output": [
+        1,
+        20,
+        6625
+      ],
+      "in_bytes": 92160,
+      "out_bytes": 530000
+    },
+    "320": {
+      "input": [
+        1,
+        3,
+        48,
+        320
+      ],
+      "output": [
+        1,
+        40,
+        6625
+      ],
+      "in_bytes": 184320,
+      "out_bytes": 1060000
+    }
+  },
+  "load_start": [
+    19.73291015625,
+    19.55224609375,
+    18.63232421875
+  ],
+  "soc": "Ascend310B1",
+  "run_mode": 0,
+  "load_before_measurement": [
+    19.25,
+    19.419921875,
+    18.6396484375
+  ],
+  "load_end": [
+    19.30615234375,
+    19.384765625,
+    18.81591796875
+  ],
+  "csv_sha256": "7d93e0fcd2481afe25e5aad69a754555c1778c79619a622ecf6be764f9556334",
+  "validation_sha256": "44fbc083711204e1db035da8a63849c213b22e4309ec063724675baa21834de9"
+}

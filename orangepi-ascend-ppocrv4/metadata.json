@@ -1,0 +1,5 @@
+{
+  "title": "在昇腾 310B1 上部署 PP-OCRv4 中文行识别，实测 CPU、NPU 与两档输入宽度",
+  "category": "昇腾",
+  "tags": ["Ascend310B1", "PP-OCRv4", "CANN", "ATC", "pyACL", "ONNX Runtime"]
+}

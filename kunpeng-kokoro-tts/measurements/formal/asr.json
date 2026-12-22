@@ -1,0 +1,450 @@
+[
+  {
+    "file": "r00-1-long.wav",
+    "digest": "9b4c4c0fadb331b761ffbd613bc69306e0512bf75e8226694e788b4b7939fbd3",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r00-1-short.wav",
+    "digest": "bd2bdbcd62ed80f251b8af9adaeac6f614b0a6592e6c1e7432e3f6f90878e81f",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r00-2-long.wav",
+    "digest": "76774205cbaaacf04db7347fbbe03feaa66a4d8e67a3e40e4207e8fd8de1c2d5",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r00-2-short.wav",
+    "digest": "9e2b7ef1864f6fc34b8d50ccd8405cad7192d6d4cf303c11c2dadf1a8f521e25",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r00-4-long.wav",
+    "digest": "76774205cbaaacf04db7347fbbe03feaa66a4d8e67a3e40e4207e8fd8de1c2d5",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r00-4-short.wav",
+    "digest": "9e2b7ef1864f6fc34b8d50ccd8405cad7192d6d4cf303c11c2dadf1a8f521e25",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r00-8-long.wav",
+    "digest": "76774205cbaaacf04db7347fbbe03feaa66a4d8e67a3e40e4207e8fd8de1c2d5",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r00-8-short.wav",
+    "digest": "9e2b7ef1864f6fc34b8d50ccd8405cad7192d6d4cf303c11c2dadf1a8f521e25",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r01-1-long.wav",
+    "digest": "900fd9a5efa9ea5d34eb23fa63356de48033466d0b840a2b54786588a9eb9614",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r01-1-short.wav",
+    "digest": "feaab41c6f1fd14566ca4eba3e82fa65af55ba607297c10f200a615aebace0da",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r01-2-long.wav",
+    "digest": "900fd9a5efa9ea5d34eb23fa63356de48033466d0b840a2b54786588a9eb9614",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r01-2-short.wav",
+    "digest": "feaab41c6f1fd14566ca4eba3e82fa65af55ba607297c10f200a615aebace0da",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r01-4-long.wav",
+    "digest": "900fd9a5efa9ea5d34eb23fa63356de48033466d0b840a2b54786588a9eb9614",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r01-4-short.wav",
+    "digest": "feaab41c6f1fd14566ca4eba3e82fa65af55ba607297c10f200a615aebace0da",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r01-8-long.wav",
+    "digest": "e2084e197374d7e75cde93ed2d7db7eb9059b3e6caca85f18814e7f6c833c2cf",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r01-8-short.wav",
+    "digest": "956cedd45d95194f3cc812fe933225e3bbb08857d33faa215581b2739bae5fed",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r02-1-long.wav",
+    "digest": "77295d6d96c95700115179e253fc25a73144785296c9664046116edb3ca14e31",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r02-1-short.wav",
+    "digest": "ea831f8b9d633450d3e5b5e835e93a146e6e4f542ea70715d1bbee73a8394f5d",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r02-2-long.wav",
+    "digest": "77295d6d96c95700115179e253fc25a73144785296c9664046116edb3ca14e31",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r02-2-short.wav",
+    "digest": "ea831f8b9d633450d3e5b5e835e93a146e6e4f542ea70715d1bbee73a8394f5d",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r02-4-long.wav",
+    "digest": "6cc663aeb5474605a5ba8f047e8ee2b7a03abbc4422464d84f1f93f00b1de0fe",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r02-4-short.wav",
+    "digest": "a7799cb73835350b9ddbd6731e7254f0a44a0bc9a30e5ac238deb70b9768e017",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r02-8-long.wav",
+    "digest": "6cc663aeb5474605a5ba8f047e8ee2b7a03abbc4422464d84f1f93f00b1de0fe",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r02-8-short.wav",
+    "digest": "a7799cb73835350b9ddbd6731e7254f0a44a0bc9a30e5ac238deb70b9768e017",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r03-1-long.wav",
+    "digest": "c4585a1b9ae248108c0e307f844de56f484821c81d48f6d41c92bc808c6417c0",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r03-1-short.wav",
+    "digest": "9c70ecf7cb2d2e5109f6e2d13b95826ccdd8b0c4b9925ac743b63b4aad7fde6a",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r03-2-long.wav",
+    "digest": "c8626e051fc2e8f004f2a1ad78b5a2884143e390b32904173322101aae1d375d",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r03-2-short.wav",
+    "digest": "568a8471690a732e4b63c9ef7e60fcdb2a6590da286d4ad63af651723c657602",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r03-4-long.wav",
+    "digest": "c4585a1b9ae248108c0e307f844de56f484821c81d48f6d41c92bc808c6417c0",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r03-4-short.wav",
+    "digest": "9c70ecf7cb2d2e5109f6e2d13b95826ccdd8b0c4b9925ac743b63b4aad7fde6a",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r03-8-long.wav",
+    "digest": "c8626e051fc2e8f004f2a1ad78b5a2884143e390b32904173322101aae1d375d",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r03-8-short.wav",
+    "digest": "568a8471690a732e4b63c9ef7e60fcdb2a6590da286d4ad63af651723c657602",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r04-1-long.wav",
+    "digest": "c373a254c7c691753ce1e7e0e87ba9a1328f323c3f65f810b0e7ea1f3119e3f3",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r04-1-short.wav",
+    "digest": "861107eabe92385b20f33ff3adc1ee991aeddef1abf414fc3d748dbdbb25599e",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r04-2-long.wav",
+    "digest": "c373a254c7c691753ce1e7e0e87ba9a1328f323c3f65f810b0e7ea1f3119e3f3",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r04-2-short.wav",
+    "digest": "861107eabe92385b20f33ff3adc1ee991aeddef1abf414fc3d748dbdbb25599e",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r04-4-long.wav",
+    "digest": "c373a254c7c691753ce1e7e0e87ba9a1328f323c3f65f810b0e7ea1f3119e3f3",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r04-4-short.wav",
+    "digest": "861107eabe92385b20f33ff3adc1ee991aeddef1abf414fc3d748dbdbb25599e",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r04-8-long.wav",
+    "digest": "c373a254c7c691753ce1e7e0e87ba9a1328f323c3f65f810b0e7ea1f3119e3f3",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r04-8-short.wav",
+    "digest": "861107eabe92385b20f33ff3adc1ee991aeddef1abf414fc3d748dbdbb25599e",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r05-1-long.wav",
+    "digest": "10ae5c2c801718ba5f82d8e9e73243707208f830e59dde45a7c71c3d65f8082a",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r05-1-short.wav",
+    "digest": "c1033a8eb3e5a5e0e043f148302b80edc11e08445d8083b11076de2d73a587b4",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r05-2-long.wav",
+    "digest": "10ae5c2c801718ba5f82d8e9e73243707208f830e59dde45a7c71c3d65f8082a",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r05-2-short.wav",
+    "digest": "c1033a8eb3e5a5e0e043f148302b80edc11e08445d8083b11076de2d73a587b4",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r05-4-long.wav",
+    "digest": "b3958d621f42ba67bda5f09331c1d4d31a044855f68260d70a566752f6e27ad4",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r05-4-short.wav",
+    "digest": "cf89a5ef8065e390011c64f769265cf6f8a1bb0c5c1408ee779daf5df02adffd",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r05-8-long.wav",
+    "digest": "10ae5c2c801718ba5f82d8e9e73243707208f830e59dde45a7c71c3d65f8082a",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r05-8-short.wav",
+    "digest": "c1033a8eb3e5a5e0e043f148302b80edc11e08445d8083b11076de2d73a587b4",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r06-1-long.wav",
+    "digest": "77e927ab96eb65bf8b1a5fb6a72f4aa589343e517b1535d0e8e1762c266cf73a",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r06-1-short.wav",
+    "digest": "2774de0eb49dfc51b7533f71b7debc6faa9cdad9b51d3e2928ec2cf10c2ec5a6",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r06-2-long.wav",
+    "digest": "77e927ab96eb65bf8b1a5fb6a72f4aa589343e517b1535d0e8e1762c266cf73a",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r06-2-short.wav",
+    "digest": "2774de0eb49dfc51b7533f71b7debc6faa9cdad9b51d3e2928ec2cf10c2ec5a6",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r06-4-long.wav",
+    "digest": "c84fc9d68c2cf13a67f16fff20d728322474218fcd591747da1e21f70d86ddb0",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r06-4-short.wav",
+    "digest": "273e3a3e017def43d7e62f80f572c1e29f89fb97569c166ec2988dbc80c8b9f3",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r06-8-long.wav",
+    "digest": "77e927ab96eb65bf8b1a5fb6a72f4aa589343e517b1535d0e8e1762c266cf73a",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r06-8-short.wav",
+    "digest": "2774de0eb49dfc51b7533f71b7debc6faa9cdad9b51d3e2928ec2cf10c2ec5a6",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r07-1-long.wav",
+    "digest": "db5f06c5952b0aac11fa4791bc1a78844f1fe48565fc332e0e01dfffb1408927",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r07-1-short.wav",
+    "digest": "22e198285bc116ff6d18e21cf520f4afba3d723a00b2eaf16984b3b8685197e3",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r07-2-long.wav",
+    "digest": "db5f06c5952b0aac11fa4791bc1a78844f1fe48565fc332e0e01dfffb1408927",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r07-2-short.wav",
+    "digest": "22e198285bc116ff6d18e21cf520f4afba3d723a00b2eaf16984b3b8685197e3",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r07-4-long.wav",
+    "digest": "363675dac68e0f653a1cd711a3f9277743acb2f778a6f97da2f33bdccc02f3b9",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r07-4-short.wav",
+    "digest": "99887e8ae54e178751836b4cf83c9c26d7aa3ba2c819aef5f36d089988fcabb5",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  },
+  {
+    "file": "r07-8-long.wav",
+    "digest": "db5f06c5952b0aac11fa4791bc1a78844f1fe48565fc332e0e01dfffb1408927",
+    "chars": 45,
+    "hypothesis": "欢迎来到图书馆请保持安静您可以在一楼大听见乐图书也可以前往二楼的阅览室离开时请带好随身物品",
+    "edits": 3
+  },
+  {
+    "file": "r07-8-short.wav",
+    "digest": "22e198285bc116ff6d18e21cf520f4afba3d723a00b2eaf16984b3b8685197e3",
+    "chars": 12,
+    "hypothesis": "欢迎来到图书馆请保持安静",
+    "edits": 0
+  }
+]

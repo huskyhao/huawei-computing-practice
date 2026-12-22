@@ -2,6 +2,11 @@
 
 统一整理鲲鹏服务器和昇腾开发板上的实机实验、技术博客、复现脚本与公开数值结果。后续实验继续新增子目录，统一在本仓库维护。
 
+## 小模型部署
+
+- [在昇腾 310B1 上识别中文文本行](orangepi-ascend-ppocrv4/blog.md)使用同一份 PP-OCRv4 ONNX，对照板端 CPU 与两档静态 OM。可查看[实际输入与识别文本](orangepi-ascend-ppocrv4/assets/examples.png)，或直接运行[单行识别程序](orangepi-ascend-ppocrv4/scripts/read_line.py)。
+- [在鲲鹏上生成中文语音播报](kunpeng-kokoro-tts/blog.md)通过 Kokoro 预置音色比较 1、2、4、8 线程，提供[短句音频](kunpeng-kokoro-tts/assets/short.wav)和[长句音频](kunpeng-kokoro-tts/assets/long.wav)。两个项目可以各自独立复现。
+
 ## 实验目录
 
 | 平台 | 实验 | 正文 | 项目与复现 |
@@ -26,8 +31,10 @@
 | 鲲鹏 TaiShan-v110 | CRC32 指令、四包交错与定长循环展开 | [技术博客](kunpeng-crc32-interleave/blog.md) | [项目说明](kunpeng-crc32-interleave/README.md) |
 | 昇腾 Ascend310B1 / Orange Pi AIpro | 双模型串联、共享中间缓冲区与合并推理 | [技术博客](orangepi-ascend-model-handoff/blog.md) | [项目说明](orangepi-ascend-model-handoff/README.md) |
 | 鲲鹏 TaiShan-v110 | AoS 与 SoA 内存布局、字段数与遍历顺序 | [技术博客](kunpeng-aos-soa/blog.md) | [项目说明](kunpeng-aos-soa/README.md) |
+| 昇腾 Ascend310B1 / Orange Pi AIpro | PP-OCRv4 中文行识别、CPU 与 NPU、输入宽度和 CTC | [技术博客](orangepi-ascend-ppocrv4/blog.md) | [项目说明](orangepi-ascend-ppocrv4/README.md) |
+| 鲲鹏 TaiShan-v110 | Kokoro 中文语音合成、线程数与实时率 | [技术博客](kunpeng-kokoro-tts/blog.md) | [项目说明](kunpeng-kokoro-tts/README.md) |
 
-这些结果来自具体软硬件和受控微基准，各篇正文记录了计时范围、异常结果与适用边界。
+共 22 个独立项目。各篇正文记录具体软硬件、应用输入或微基准、计时范围和适用边界。
 
 ## 仓库结构
 
@@ -44,6 +51,7 @@ huawei-computing-practice/
 ├── kunpeng-demand-paging/
 ├── kunpeng-crc32-interleave/
 ├── kunpeng-aos-soa/
+├── kunpeng-kokoro-tts/
 ├── orangepi-ascend-onnx-om-lab/
 ├── orangepi-ascend-async-streams/
 ├── orangepi-ascend-resource-reuse/
@@ -53,7 +61,8 @@ huawei-computing-practice/
 ├── orangepi-ascend-event-dependency/
 ├── orangepi-ascend-graph-preprocessing/
 ├── orangepi-ascend-dynamic-batch/
-└── orangepi-ascend-model-handoff/
+├── orangepi-ascend-model-handoff/
+└── orangepi-ascend-ppocrv4/
 ```
 
 各项目都是普通目录，一次克隆即可获取完整公开内容：

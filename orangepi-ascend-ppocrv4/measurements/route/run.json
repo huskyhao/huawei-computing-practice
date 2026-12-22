@@ -1,0 +1,10 @@
+{
+  "soc": "Ascend310B1",
+  "run_mode": 0,
+  "seed": 69542,
+  "rounds": 9,
+  "warmup": 12,
+  "requests": 1944,
+  "sha256": "8345bbea8f94d79da97cd00eb67a85bf4b46b56b7a60520e1ee5caba49a43049",
+  "script": "1feece180ed052e1909898eb5e3b8939155b30fd56fffdeae3a2ebb0f56c8cae"
+}

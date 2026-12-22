@@ -1,0 +1,585 @@
+{
+  "font": "NotoSansCJKsc-Regular.otf",
+  "font_sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+  "pillow": "11.3.0",
+  "freetype": "2.13.3",
+  "jpeg": "9.0",
+  "rows": [
+    {
+      "id": "00_clean",
+      "text": "已付款",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "5b6b72b1e4b127fd95b38ed47dc80bc718b20edb074d0fff2e425a3bb0cef18a"
+    },
+    {
+      "id": "00_slant",
+      "text": "已付款",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "4ffc77d69d8d5a44d0ae3975ea94660a847ae28b7077560d8af1e40590e634a7"
+    },
+    {
+      "id": "00_small",
+      "text": "已付款",
+      "width": 40,
+      "height": 16,
+      "natural": 120,
+      "sha256": "737d9806a152f5cf32c3e3c42a3294343a06e3259d02ce286225b83bbb2ca118"
+    },
+    {
+      "id": "01_clean",
+      "text": "收银台",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "579ed37c7032664c36ed814cd9326497ae40334630b0821645020855577f2969"
+    },
+    {
+      "id": "01_slant",
+      "text": "收银台",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "29e7512dfcad19f4879cbe415d9f827ed3fd4305d73627b90121c169e594f587"
+    },
+    {
+      "id": "01_small",
+      "text": "收银台",
+      "width": 40,
+      "height": 16,
+      "natural": 120,
+      "sha256": "fd9043ff9b81bb644c17d465410cc34b2329d10baa8959a11c2fe59204d09b3d"
+    },
+    {
+      "id": "02_clean",
+      "text": "取件码",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "afc1292483fca669aef0f2cced432617fe386611b0e826d7d4f4d056653946f9"
+    },
+    {
+      "id": "02_slant",
+      "text": "取件码",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "55aa6e070b7251e2978d4c535c0a8597f4d167cbb98d0b79b7cf525d168a790a"
+    },
+    {
+      "id": "02_small",
+      "text": "取件码",
+      "width": 40,
+      "height": 16,
+      "natural": 120,
+      "sha256": "7d2c0eb9ee0d7b64fc9c20b59ccd61cc22cc8332b3f1efd337ad22695c1d4a61"
+    },
+    {
+      "id": "03_clean",
+      "text": "总金额",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "85b84b77a148046fe26082b0973d5ada7c609d889f7e8991c9ff44aa06aaf271"
+    },
+    {
+      "id": "03_slant",
+      "text": "总金额",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "ce9fd9689420904aad3e31377006281774ad1c1ad2a140d68feb9eb4508ca667"
+    },
+    {
+      "id": "03_small",
+      "text": "总金额",
+      "width": 40,
+      "height": 16,
+      "natural": 120,
+      "sha256": "ee729c0e47c705e767969ab5f66876179d079a9dad938636b76642e51f9721cd"
+    },
+    {
+      "id": "04_clean",
+      "text": "待复核",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "18466c815950fb7d79b63e9251764bacaf50d7f165034fa358b948c5d15c9c8e"
+    },
+    {
+      "id": "04_slant",
+      "text": "待复核",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "ec2746de4ba596e436e05a910af1198f1a1841d1635b9ee4dff0dd17b74b0a8e"
+    },
+    {
+      "id": "04_small",
+      "text": "待复核",
+      "width": 40,
+      "height": 16,
+      "natural": 120,
+      "sha256": "cb8230d86fa536dfda25598372a16fbaeeaf195560d0080ec2639dcd96f0a2ac"
+    },
+    {
+      "id": "05_clean",
+      "text": "已入库",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "17603285db81951ed363c31360a00759e6022521ce53a9438617457931d423ba"
+    },
+    {
+      "id": "05_slant",
+      "text": "已入库",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "93ac423b8d7fb66bd5312d686a239caf8badf5a5faf6a943c7b5c3d0de0c56d1"
+    },
+    {
+      "id": "05_small",
+      "text": "已入库",
+      "width": 40,
+      "height": 16,
+      "natural": 120,
+      "sha256": "ec291d7ab5167140b1d7ce73bf7bda6313f9db606f8517f61868ee7e4673cef6"
+    },
+    {
+      "id": "06_clean",
+      "text": "易碎品",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "7884e287e68726cbf7326e5e32f8de4b7d6a57e842cfd1a492cbe2b5b7361e76"
+    },
+    {
+      "id": "06_slant",
+      "text": "易碎品",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "e97d54b55af0f5b056d4dea0b3e4c84e1f0ad1fe6ecf30dd9cce9da44172cbac"
+    },
+    {
+      "id": "06_small",
+      "text": "易碎品",
+      "width": 40,
+      "height": 16,
+      "natural": 120,
+      "sha256": "5126dd4b6f5aca0db439f3173e75e7a307aef6c8b02a8cf0a55a1dcea64e1024"
+    },
+    {
+      "id": "07_clean",
+      "text": "订单号",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "65a07d613050038ebb7f94bd9e3438b2da49e0345a7b880b3a6db9ab16df0db4"
+    },
+    {
+      "id": "07_slant",
+      "text": "订单号",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "aeb49413d1fbf95e460576ab0b88c3a3b4cc52d647d3a5c6deb5589a3b87ad19"
+    },
+    {
+      "id": "07_small",
+      "text": "订单号",
+      "width": 40,
+      "height": 16,
+      "natural": 120,
+      "sha256": "048642d67ac3b65d0f4e9ad64d445235914ce12502553694082dbc7bae25c544"
+    },
+    {
+      "id": "08_clean",
+      "text": "净含量",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "bc548156b102def8597e56b00ebf9634f574e4f96bf2ad50b0e39d45fb00cd4e"
+    },
+    {
+      "id": "08_slant",
+      "text": "净含量",
+      "width": 120,
+      "height": 48,
+      "natural": 120,
+      "sha256": "51d5019e1c482621b7a99ef4f8e17529d4c72d53cb6875c0673b3699dad896bc"
+    },
+    {
+      "id": "08_small",
+      "text": "净含量",
+      "width": 40,
+      "height": 16,
+      "natural": 120,
+      "sha256": "eba7585df970b3ae0d38fe681e0a9fcb2fe0e6ed830e9a6921a027d56aa03465"
+    },
+    {
+      "id": "09_clean",
+      "text": "共12件",
+      "width": 124,
+      "height": 48,
+      "natural": 124,
+      "sha256": "7e2ec98ececfb324545080de1ae9b2673f572e561ba94b6c1e1b62bc2c5af771"
+    },
+    {
+      "id": "09_slant",
+      "text": "共12件",
+      "width": 124,
+      "height": 48,
+      "natural": 124,
+      "sha256": "2b3f73c66757cfcbee07014200dd30f82f433bdbfab86995fe88031def0f7e82"
+    },
+    {
+      "id": "09_small",
+      "text": "共12件",
+      "width": 41,
+      "height": 16,
+      "natural": 123,
+      "sha256": "0cb8a97749189a6f726122f172f1b0b28e9910dc1be93fff99cc225ee1783437"
+    },
+    {
+      "id": "10_clean",
+      "text": "A303",
+      "width": 94,
+      "height": 48,
+      "natural": 94,
+      "sha256": "4ce6efab7ce124b3c5d4d4dfd87efd9606cbebea234f6f9cb4310934d43362f8"
+    },
+    {
+      "id": "10_slant",
+      "text": "A303",
+      "width": 94,
+      "height": 48,
+      "natural": 94,
+      "sha256": "b784cabebcccb8d9ef5b1fb7b831dc5d118a14f0d4df707a59d901b4adb0abaf"
+    },
+    {
+      "id": "10_small",
+      "text": "A303",
+      "width": 31,
+      "height": 16,
+      "natural": 93,
+      "sha256": "106b4f4ab95043396dcb213219758deb1a2dd206bd9ecf3163a0929bf83dcdf6"
+    },
+    {
+      "id": "11_clean",
+      "text": "货架B7",
+      "width": 128,
+      "height": 48,
+      "natural": 128,
+      "sha256": "32ba0620852ae0d3cf7cef061eda8050608d2ae64ca486a3b1acfe3727cc7874"
+    },
+    {
+      "id": "11_slant",
+      "text": "货架B7",
+      "width": 128,
+      "height": 48,
+      "natural": 128,
+      "sha256": "6513298024d1a483569d30a437e42c0317e3229241502178fa5ed929bcacae17"
+    },
+    {
+      "id": "11_small",
+      "text": "货架B7",
+      "width": 43,
+      "height": 16,
+      "natural": 129,
+      "sha256": "5d158e998000b2f34fff24018887f85b91ed1ff822d0b5716aaaec2304a921b3"
+    },
+    {
+      "id": "12_clean",
+      "text": "订单金额128.50元",
+      "width": 302,
+      "height": 48,
+      "natural": 302,
+      "sha256": "d992bd33e7acc968d6d1bd44932d0be1d7239844b316186a04a44c69ac0a9982"
+    },
+    {
+      "id": "12_slant",
+      "text": "订单金额128.50元",
+      "width": 302,
+      "height": 48,
+      "natural": 302,
+      "sha256": "ec80739d7d07aea49b3c58af436e842faa76d2cd1660bfa24089d131e8552fe7"
+    },
+    {
+      "id": "12_small",
+      "text": "订单金额128.50元",
+      "width": 101,
+      "height": 16,
+      "natural": 303,
+      "sha256": "d6be675bb9f55998b52f4c7febaaa21ae914baa1baa99a1ed0c5c360ba4af8f3"
+    },
+    {
+      "id": "13_clean",
+      "text": "商品数量合计18件",
+      "width": 304,
+      "height": 48,
+      "natural": 304,
+      "sha256": "404886134ab6dd010c78c84095da239dcf989ed9215fedd01677aa0a56a5b638"
+    },
+    {
+      "id": "13_slant",
+      "text": "商品数量合计18件",
+      "width": 304,
+      "height": 48,
+      "natural": 304,
+      "sha256": "25def01806398f2bbfcb027092ec0d4255a39cb9f2ef760e9ef0a5583e92186c"
+    },
+    {
+      "id": "13_small",
+      "text": "商品数量合计18件",
+      "width": 101,
+      "height": 16,
+      "natural": 303,
+      "sha256": "e4cc5b5e7c41d8235111daa8379085ddc84f3821492497f442a1c03b42e4073e"
+    },
+    {
+      "id": "14_clean",
+      "text": "配件编号BX62048",
+      "width": 301,
+      "height": 48,
+      "natural": 301,
+      "sha256": "51e074c660bfb8086ddc5583d0c73542c9a7338db414583dffd8ab71636d7590"
+    },
+    {
+      "id": "14_slant",
+      "text": "配件编号BX62048",
+      "width": 301,
+      "height": 48,
+      "natural": 301,
+      "sha256": "5ce11c32501653d1ac11a442b7e17c7050928c6af35bcd14ee36c61a9f16e96d"
+    },
+    {
+      "id": "14_small",
+      "text": "配件编号BX62048",
+      "width": 100,
+      "height": 16,
+      "natural": 300,
+      "sha256": "908c861b415f8905a9d3b2cf1fc0a8229ae05cff106272d792ed5a2989f467df"
+    },
+    {
+      "id": "15_clean",
+      "text": "到货后请当面验收",
+      "width": 300,
+      "height": 48,
+      "natural": 300,
+      "sha256": "cf38ddf86f28738cb731a907389db02a0fcc420be8a6d59f7c7617bbb168db67"
+    },
+    {
+      "id": "15_slant",
+      "text": "到货后请当面验收",
+      "width": 300,
+      "height": 48,
+      "natural": 300,
+      "sha256": "36cc4ada879ed5ed738ac54c03d23f7b0239a0e6a94c1556c8001718d19b39c0"
+    },
+    {
+      "id": "15_small",
+      "text": "到货后请当面验收",
+      "width": 100,
+      "height": 16,
+      "natural": 300,
+      "sha256": "244f0834c0df89144e3b07f83aa0d6d16dd8e70c33e0d28eee8b8d900e57a908"
+    },
+    {
+      "id": "16_clean",
+      "text": "合计人民币壹佰元整",
+      "width": 336,
+      "height": 48,
+      "natural": 336,
+      "sha256": "9aa91f616ddfb2101734ba2832c0b015b4e861c1bb173af098c924a9a6f99094"
+    },
+    {
+      "id": "16_slant",
+      "text": "合计人民币壹佰元整",
+      "width": 336,
+      "height": 48,
+      "natural": 336,
+      "sha256": "216c72c896c64bfcc49b1fe981c42595048638f28d678752a8e7ebc4b66d4a22"
+    },
+    {
+      "id": "16_small",
+      "text": "合计人民币壹佰元整",
+      "width": 112,
+      "height": 16,
+      "natural": 336,
+      "sha256": "1177fa36b1683f556a3467bb67c3fed5b038ecfc5160b280b80255bd36953dbf"
+    },
+    {
+      "id": "17_clean",
+      "text": "仓库北区第六排货架",
+      "width": 336,
+      "height": 48,
+      "natural": 336,
+      "sha256": "010f355aabafa80ad1b7fe4924608746b2934d081f05aba155cc4123bb8da4b5"
+    },
+    {
+      "id": "17_slant",
+      "text": "仓库北区第六排货架",
+      "width": 336,
+      "height": 48,
+      "natural": 336,
+      "sha256": "269e26d2a4a9e52e152e9706e80343ade45259ec00a9f7e26a928d0e785a0e12"
+    },
+    {
+      "id": "17_small",
+      "text": "仓库北区第六排货架",
+      "width": 112,
+      "height": 16,
+      "natural": 336,
+      "sha256": "e700402d4a86069c1c58c0271fe863a3117961bb992e1c500bed966fbb105f67"
+    },
+    {
+      "id": "18_clean",
+      "text": "批次号YH008625",
+      "width": 285,
+      "height": 48,
+      "natural": 285,
+      "sha256": "f96bf5ebabc10ec3151d595b49ac774f955e65b71ddd4b99a67777ad07eb34f2"
+    },
+    {
+      "id": "18_slant",
+      "text": "批次号YH008625",
+      "width": 285,
+      "height": 48,
+      "natural": 285,
+      "sha256": "0adaf3e66205957a298c9014d35ff169e361a9a6df6995aaff1e0ec435078bbe"
+    },
+    {
+      "id": "18_small",
+      "text": "批次号YH008625",
+      "width": 95,
+      "height": 16,
+      "natural": 285,
+      "sha256": "f32508baf5c1c9e8c9dc2c88533aa5f30252914a8f6b7c7fffe08cc225bfdcaa"
+    },
+    {
+      "id": "19_clean",
+      "text": "电子发票请妥善保管",
+      "width": 336,
+      "height": 48,
+      "natural": 336,
+      "sha256": "7a43d8a0e8bb9118a498e84585acfc786f754011ede639ce53a7bb1778b35840"
+    },
+    {
+      "id": "19_slant",
+      "text": "电子发票请妥善保管",
+      "width": 336,
+      "height": 48,
+      "natural": 336,
+      "sha256": "8ca6880aa23f94c3b43b6f0c15085e2f82c9a3650d495191344dedf55ef09ba8"
+    },
+    {
+      "id": "19_small",
+      "text": "电子发票请妥善保管",
+      "width": 112,
+      "height": 16,
+      "natural": 336,
+      "sha256": "ad988ca945235ea2efa08af5a26d1514e5f76e6c412e274fb77d8f4d54d52a0d"
+    },
+    {
+      "id": "20_clean",
+      "text": "整箱数量24瓶装",
+      "width": 268,
+      "height": 48,
+      "natural": 268,
+      "sha256": "835e0ea0413fc8e78fab8b92796967cd98a08dd876244e78a93ce69e241e1cc5"
+    },
+    {
+      "id": "20_slant",
+      "text": "整箱数量24瓶装",
+      "width": 268,
+      "height": 48,
+      "natural": 268,
+      "sha256": "9b7975d587805c47eca334be2e98514675c10aab5753986d3a17d0311c077880"
+    },
+    {
+      "id": "20_small",
+      "text": "整箱数量24瓶装",
+      "width": 89,
+      "height": 16,
+      "natural": 267,
+      "sha256": "86e1c3f85daece72ac93b4db86534089e1e32925cb125b55a317d3bc728c448f"
+    },
+    {
+      "id": "21_clean",
+      "text": "请核对商品名称及数量",
+      "width": 372,
+      "height": 48,
+      "natural": 372,
+      "sha256": "9d6d8b3067234eb1c8faf553ca82fc6a1d4238d5d8523896bd81b12522018eb6"
+    },
+    {
+      "id": "21_slant",
+      "text": "请核对商品名称及数量",
+      "width": 372,
+      "height": 48,
+      "natural": 372,
+      "sha256": "9472029ee67b9212a631580b51f2caf1271e78a1a059a3c4ca96ee433e9b930e"
+    },
+    {
+      "id": "21_small",
+      "text": "请核对商品名称及数量",
+      "width": 124,
+      "height": 16,
+      "natural": 372,
+      "sha256": "eae23a056a72360d9d74fcacb29f539cd5b5c0766b986720099f5c575afc6f02"
+    },
+    {
+      "id": "22_clean",
+      "text": "支付方式银行卡",
+      "width": 264,
+      "height": 48,
+      "natural": 264,
+      "sha256": "02eacdc45331670fc59c3db94a0ce104be9101cbe822abace02d05a50860de27"
+    },
+    {
+      "id": "22_slant",
+      "text": "支付方式银行卡",
+      "width": 264,
+      "height": 48,
+      "natural": 264,
+      "sha256": "38ca7fe42686bb6823aa86c594262261b299a14c009c5b4a0fc02fef0c87df56"
+    },
+    {
+      "id": "22_small",
+      "text": "支付方式银行卡",
+      "width": 88,
+      "height": 16,
+      "natural": 264,
+      "sha256": "5da036de852ca0437b9f9121be08d5881dea99cb53b0a2a23fc40390ec97e9e2"
+    },
+    {
+      "id": "23_clean",
+      "text": "自助取件柜03号门",
+      "width": 304,
+      "height": 48,
+      "natural": 304,
+      "sha256": "51ac9bdb3f6311671cb5e114ee06003a711a641ae142d250a9771514bcba5253"
+    },
+    {
+      "id": "23_slant",
+      "text": "自助取件柜03号门",
+      "width": 304,
+      "height": 48,
+      "natural": 304,
+      "sha256": "5f10a3d0414b0f780641d1efcfe00aecc96cf63a676b8174fff266f044a3f097"
+    },
+    {
+      "id": "23_small",
+      "text": "自助取件柜03号门",
+      "width": 101,
+      "height": 16,
+      "natural": 303,
+      "sha256": "d316253cd38b3858f7ca8bbca29972d01778c3acf63bc30a394856e2b8dfa7d0"
+    }
+  ]
+}

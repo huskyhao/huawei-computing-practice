@@ -1,0 +1,63 @@
+{
+  "onnx_sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+  "onnx_bytes": 10857958,
+  "opset": 12,
+  "dictionary": 6623,
+  "nodes": {
+    "Constant": 420,
+    "Conv": 38,
+    "BatchNormalization": 6,
+    "Mul": 107,
+    "Add": 107,
+    "Clip": 28,
+    "Div": 33,
+    "GlobalAveragePool": 2,
+    "Relu": 2,
+    "HardSigmoid": 2,
+    "AveragePool": 1,
+    "Sigmoid": 7,
+    "Shape": 4,
+    "Cast": 23,
+    "Slice": 10,
+    "Concat": 7,
+    "Reshape": 6,
+    "Transpose": 9,
+    "ReduceMean": 10,
+    "Sub": 5,
+    "Pow": 5,
+    "Sqrt": 5,
+    "MatMul": 13,
+    "Squeeze": 7,
+    "Softmax": 3
+  },
+  "models": {
+    "320": {
+      "command": [
+        "atc",
+        "--framework=5",
+        "--model=models/rec.onnx",
+        "--soc_version=Ascend310B1",
+        "--input_format=NCHW",
+        "--input_shape=x:1,3,48,320",
+        "--output=models/rec320"
+      ],
+      "seconds": 233.7652163709281,
+      "sha256": "7813081e5ff10005199c3222ef6ef8de234b9b1628f188e22f27bec29de39605",
+      "size": 8800995
+    },
+    "160": {
+      "command": [
+        "atc",
+        "--framework=5",
+        "--model=models/rec.onnx",
+        "--soc_version=Ascend310B1",
+        "--input_format=NCHW",
+        "--input_shape=x:1,3,48,160",
+        "--output=models/rec160"
+      ],
+      "seconds": 229.68107574700844,
+      "sha256": "d3773c1c711a260dfbb0937412c44d3dd03d3fb8cad63aebd43e5a5316ac718a",
+      "size": 8784690
+    }
+  }
+}

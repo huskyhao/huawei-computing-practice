@@ -1,0 +1,6 @@
+# Add-on wheels in .deps for an existing CANN-compatible environment
+onnxruntime==1.18.1
+pillow==11.3.0
+flatbuffers==24.3.25
+coloredlogs==15.0.1
+humanfriendly==10.0
