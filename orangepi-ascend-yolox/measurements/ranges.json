@@ -1,0 +1,162 @@
+[
+  {
+    "model": "nano",
+    "backend": "CPUExecutionProvider",
+    "image": "coffee",
+    "head": "objectness",
+    "low": -5.960464477539063e-08,
+    "high": 0.9825781583786011,
+    "negative": 699,
+    "above_one": 0
+  },
+  {
+    "model": "nano",
+    "backend": "CPUExecutionProvider",
+    "image": "coffee",
+    "head": "class",
+    "low": -5.960464477539063e-08,
+    "high": 0.9328933954238892,
+    "negative": 805,
+    "above_one": 0
+  },
+  {
+    "model": "nano",
+    "backend": "CPUExecutionProvider",
+    "image": "chelsea",
+    "head": "objectness",
+    "low": -1.1920928955078125e-07,
+    "high": 0.7694480419158936,
+    "negative": 652,
+    "above_one": 0
+  },
+  {
+    "model": "nano",
+    "backend": "CPUExecutionProvider",
+    "image": "chelsea",
+    "head": "class",
+    "low": -5.960464477539063e-08,
+    "high": 0.8187816143035889,
+    "negative": 687,
+    "above_one": 0
+  },
+  {
+    "model": "nano",
+    "backend": "acl.mdl.execute",
+    "image": "coffee",
+    "head": "objectness",
+    "low": 1.52587890625e-05,
+    "high": 0.982421875,
+    "negative": 0,
+    "above_one": 0
+  },
+  {
+    "model": "nano",
+    "backend": "acl.mdl.execute",
+    "image": "coffee",
+    "head": "class",
+    "low": 1.52587890625e-05,
+    "high": 0.93359375,
+    "negative": 0,
+    "above_one": 0
+  },
+  {
+    "model": "nano",
+    "backend": "acl.mdl.execute",
+    "image": "chelsea",
+    "head": "objectness",
+    "low": 1.52587890625e-05,
+    "high": 0.77099609375,
+    "negative": 0,
+    "above_one": 0
+  },
+  {
+    "model": "nano",
+    "backend": "acl.mdl.execute",
+    "image": "chelsea",
+    "head": "class",
+    "low": 1.52587890625e-05,
+    "high": 0.81787109375,
+    "negative": 0,
+    "above_one": 0
+  },
+  {
+    "model": "tiny",
+    "backend": "CPUExecutionProvider",
+    "image": "coffee",
+    "head": "objectness",
+    "low": -5.960464477539063e-08,
+    "high": 0.8966794013977051,
+    "negative": 252,
+    "above_one": 0
+  },
+  {
+    "model": "tiny",
+    "backend": "CPUExecutionProvider",
+    "image": "coffee",
+    "head": "class",
+    "low": -5.960464477539063e-08,
+    "high": 0.9403419494628906,
+    "negative": 573,
+    "above_one": 0
+  },
+  {
+    "model": "tiny",
+    "backend": "CPUExecutionProvider",
+    "image": "chelsea",
+    "head": "objectness",
+    "low": -5.960464477539063e-08,
+    "high": 0.9802637100219727,
+    "negative": 276,
+    "above_one": 0
+  },
+  {
+    "model": "tiny",
+    "backend": "CPUExecutionProvider",
+    "image": "chelsea",
+    "head": "class",
+    "low": -5.960464477539063e-08,
+    "high": 0.9091286063194275,
+    "negative": 95,
+    "above_one": 0
+  },
+  {
+    "model": "tiny",
+    "backend": "acl.mdl.execute",
+    "image": "coffee",
+    "head": "objectness",
+    "low": 1.52587890625e-05,
+    "high": 0.8955078125,
+    "negative": 0,
+    "above_one": 0
+  },
+  {
+    "model": "tiny",
+    "backend": "acl.mdl.execute",
+    "image": "coffee",
+    "head": "class",
+    "low": 1.52587890625e-05,
+    "high": 0.9404296875,
+    "negative": 0,
+    "above_one": 0
+  },
+  {
+    "model": "tiny",
+    "backend": "acl.mdl.execute",
+    "image": "chelsea",
+    "head": "objectness",
+    "low": 1.52587890625e-05,
+    "high": 0.98046875,
+    "negative": 0,
+    "above_one": 0
+  },
+  {
+    "model": "tiny",
+    "backend": "acl.mdl.execute",
+    "image": "chelsea",
+    "head": "class",
+    "low": 1.52587890625e-05,
+    "high": 0.9091796875,
+    "negative": 0,
+    "above_one": 0
+  }
+]

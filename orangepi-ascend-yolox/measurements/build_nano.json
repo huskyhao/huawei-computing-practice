@@ -1,0 +1,46 @@
+{
+  "model": "nano",
+  "command": [
+    "atc",
+    "--framework=5",
+    "--model=../../models/nano.onnx",
+    "--input_format=NCHW",
+    "--input_shape=images:1,3,416,416",
+    "--soc_version=Ascend310B1",
+    "--output=../../models/nano"
+  ],
+  "cwd": "logs/atc_nano",
+  "onnx_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+  "om_sha256": "b22b7779452752f6b694d6613e46b7dc5e5f94fefa80c7d7eca00746d1ceb050",
+  "compile_ns": 222360280511,
+  "onnx_bytes": 3659407,
+  "om_bytes": 3326012,
+  "opset": 11,
+  "shapes": [
+    [
+      1,
+      3,
+      416,
+      416
+    ],
+    [
+      1,
+      3549,
+      85
+    ]
+  ],
+  "node_types": {
+    "Slice": 8,
+    "Concat": 18,
+    "Conv": 113,
+    "Sigmoid": 110,
+    "Mul": 104,
+    "Add": 7,
+    "MaxPool": 3,
+    "Resize": 2,
+    "Reshape": 3,
+    "Transpose": 1
+  },
+  "initializer_elements": 904481,
+  "grouped_conv": 30
+}

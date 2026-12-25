@@ -1,0 +1,93 @@
+{
+  "seed": 40107,
+  "rounds": 1,
+  "warmups": 1,
+  "sample_ids": [
+    266,
+    332,
+    770,
+    50
+  ],
+  "nrows": 50,
+  "cpus": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "loads": [
+    {
+      "model": "fp32",
+      "threads": 4,
+      "load_ns": 3614502107,
+      "session_ns": 3590880630
+    },
+    {
+      "model": "int8",
+      "threads": 1,
+      "load_ns": 2029135314,
+      "session_ns": 2005892710
+    },
+    {
+      "model": "fp32",
+      "threads": 2,
+      "load_ns": 3265917408,
+      "session_ns": 3243654201
+    },
+    {
+      "model": "int8",
+      "threads": 2,
+      "load_ns": 2004211911,
+      "session_ns": 1981391950
+    },
+    {
+      "model": "fp32",
+      "threads": 8,
+      "load_ns": 3152494502,
+      "session_ns": 3130011503
+    },
+    {
+      "model": "int8",
+      "threads": 16,
+      "load_ns": 2023597454,
+      "session_ns": 2001188726
+    },
+    {
+      "model": "fp32",
+      "threads": 16,
+      "load_ns": 3139705301,
+      "session_ns": 3117078212
+    },
+    {
+      "model": "int8",
+      "threads": 8,
+      "load_ns": 2032967537,
+      "session_ns": 2010243987
+    },
+    {
+      "model": "int8",
+      "threads": 4,
+      "load_ns": 2098194632,
+      "session_ns": 2076262028
+    },
+    {
+      "model": "fp32",
+      "threads": 1,
+      "load_ns": 3240676474,
+      "session_ns": 3218050255
+    }
+  ],
+  "max_rss_kib": 8082472
+}

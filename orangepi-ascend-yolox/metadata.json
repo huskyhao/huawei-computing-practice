@@ -1,0 +1,12 @@
+{
+  "title": "昇腾 310B1 部署 YOLOX-Nano 与 Tiny 的端到端延迟和召回率实测",
+  "category": "昇腾",
+  "tags": [
+    "Ascend310B1",
+    "CANN",
+    "ATC",
+    "pyACL",
+    "YOLOX",
+    "目标检测"
+  ]
+}

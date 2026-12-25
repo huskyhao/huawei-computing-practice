@@ -1,0 +1,12 @@
+{
+  "title": "在鲲鹏上部署 SenseVoiceSmall，比较 INT8 量化前后的字错率与转写吞吐",
+  "category": "鲲鹏",
+  "tags": [
+    "AArch64",
+    "SenseVoiceSmall",
+    "ONNX Runtime",
+    "INT8",
+    "NUMA",
+    "语音识别"
+  ]
+}

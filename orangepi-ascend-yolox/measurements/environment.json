@@ -1,0 +1,38 @@
+{
+  "board": "Orange Pi Ai Pro 20T",
+  "os": "Ubuntu 22.04.3 LTS",
+  "kernel": "5.10.0+",
+  "arch": "aarch64",
+  "cpus": 4,
+  "permitted": [
+    0,
+    1,
+    2
+  ],
+  "memory_kib": 24241728,
+  "python": "3.10.12",
+  "compiler": [
+    "GCC",
+    "11.4.0"
+  ],
+  "glibc": "2.35",
+  "cann": "8.0.0",
+  "npu_smi": "23.0.0",
+  "health": "Alarm",
+  "alarms": [
+    "80E3A203"
+  ],
+  "packages": {
+    "numpy": "1.24.0",
+    "onnx": "1.16.2",
+    "onnxruntime": "1.18.1",
+    "opencv-python-headless": "4.10.0.84",
+    "protobuf": "3.20.3",
+    "sympy": "1.12",
+    "mpmath": "1.4.1",
+    "packaging": "24.2",
+    "flatbuffers": "24.3.25",
+    "coloredlogs": "15.0.1",
+    "humanfriendly": "10.0"
+  }
+}

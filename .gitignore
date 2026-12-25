@@ -1,4 +1,4 @@
-# Local runtime files for the two deployment guides.
+# Local runtime files for the deployment guides.
 **/__pycache__/
 *.pyc
 **/.venv/
@@ -14,3 +14,14 @@
 /kunpeng-kokoro-tts/measurements/*/*.log
 /kunpeng-kokoro-tts/models/
 /kunpeng-kokoro-tts/measurements/*/*.wav
+/orangepi-ascend-yolox/logs/
+/orangepi-ascend-yolox/models/
+/orangepi-ascend-yolox/kernel_meta/
+/orangepi-ascend-yolox/.eval/
+/orangepi-ascend-yolox/measurements/*/*.npz
+/orangepi-ascend-yolox/predictions/
+/orangepi-ascend-yolox/redrawn/
+/kunpeng-sensevoice/logs/
+/kunpeng-sensevoice/models/
+/kunpeng-sensevoice/.eval/
+/kunpeng-sensevoice/redrawn/

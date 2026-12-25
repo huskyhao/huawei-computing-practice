@@ -1,0 +1,13 @@
+numpy==2.2.6
+onnxruntime==1.27.0
+kaldi-native-fbank==1.24.0
+soundfile==0.13.1
+onnx==1.21.0
+# Transitive wheels present during the AArch64 run
+cffi==2.1.1
+flatbuffers==26.12.11
+ml-dtypes==0.7.0
+packaging==26.4
+protobuf==7.37.1
+pycparser==3.12
+typing-extensions==4.16.0

@@ -1,0 +1,142 @@
+{
+  "cpus": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "rows": [
+    {
+      "model": "fp32",
+      "threads": 8,
+      "before_kib": 53940,
+      "loaded_kib": 1402116,
+      "max_rss_kib": 1402116,
+      "session_ns": 3645623960,
+      "load_ns": 3669101883,
+      "first_ns": 624112161,
+      "text": "这并不是告别，这是一个篇章的结束，也是新篇章的开始。",
+      "round": 0
+    },
+    {
+      "model": "int8",
+      "threads": 8,
+      "before_kib": 53940,
+      "loaded_kib": 504732,
+      "max_rss_kib": 519804,
+      "session_ns": 2141579039,
+      "load_ns": 2165774496,
+      "first_ns": 294605121,
+      "text": "这并不是告别，这是一个篇章的结束，也是新篇章的开始。",
+      "round": 0
+    },
+    {
+      "model": "int8",
+      "threads": 8,
+      "before_kib": 53932,
+      "loaded_kib": 504728,
+      "max_rss_kib": 520568,
+      "session_ns": 2123377399,
+      "load_ns": 2147631688,
+      "first_ns": 294210799,
+      "text": "这并不是告别，这是一个篇章的结束，也是新篇章的开始。",
+      "round": 1
+    },
+    {
+      "model": "fp32",
+      "threads": 8,
+      "before_kib": 53940,
+      "loaded_kib": 1418252,
+      "max_rss_kib": 1418252,
+      "session_ns": 3630393339,
+      "load_ns": 3653786992,
+      "first_ns": 620784739,
+      "text": "这并不是告别，这是一个篇章的结束，也是新篇章的开始。",
+      "round": 1
+    },
+    {
+      "model": "fp32",
+      "threads": 8,
+      "before_kib": 53940,
+      "loaded_kib": 1402128,
+      "max_rss_kib": 1402128,
+      "session_ns": 3750467681,
+      "load_ns": 3773955204,
+      "first_ns": 621647524,
+      "text": "这并不是告别，这是一个篇章的结束，也是新篇章的开始。",
+      "round": 2
+    },
+    {
+      "model": "int8",
+      "threads": 8,
+      "before_kib": 53940,
+      "loaded_kib": 504744,
+      "max_rss_kib": 521884,
+      "session_ns": 2201721849,
+      "load_ns": 2226072468,
+      "first_ns": 294038557,
+      "text": "这并不是告别，这是一个篇章的结束，也是新篇章的开始。",
+      "round": 2
+    },
+    {
+      "model": "fp32",
+      "threads": 8,
+      "before_kib": 53940,
+      "loaded_kib": 1425612,
+      "max_rss_kib": 1425612,
+      "session_ns": 3629139398,
+      "load_ns": 3652386170,
+      "first_ns": 631376328,
+      "text": "这并不是告别，这是一个篇章的结束，也是新篇章的开始。",
+      "round": 3
+    },
+    {
+      "model": "int8",
+      "threads": 8,
+      "before_kib": 53940,
+      "loaded_kib": 505180,
+      "max_rss_kib": 521880,
+      "session_ns": 2143479839,
+      "load_ns": 2167535456,
+      "first_ns": 290566905,
+      "text": "这并不是告别，这是一个篇章的结束，也是新篇章的开始。",
+      "round": 3
+    },
+    {
+      "model": "int8",
+      "threads": 8,
+      "before_kib": 53940,
+      "loaded_kib": 504884,
+      "max_rss_kib": 521876,
+      "session_ns": 2140517119,
+      "load_ns": 2164774567,
+      "first_ns": 293101021,
+      "text": "这并不是告别，这是一个篇章的结束，也是新篇章的开始。",
+      "round": 4
+    },
+    {
+      "model": "fp32",
+      "threads": 8,
+      "before_kib": 53940,
+      "loaded_kib": 1414416,
+      "max_rss_kib": 1414416,
+      "session_ns": 3629262917,
+      "load_ns": 3652667470,
+      "first_ns": 623447876,
+      "text": "这并不是告别，这是一个篇章的结束，也是新篇章的开始。",
+      "round": 4
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "4": {
+    "workers": 4,
+    "threads": 4,
+    "changed": 0,
+    "policies": {
+      "random": {
+        "batches": [
+          {
+            "round": 0,
+            "audio_s": 373.48,
+            "seconds": 4.36846231,
+            "throughput": 85.49461423646802,
+            "finish_gap_s": 0.21187884
+          },
+          {
+            "round": 1,
+            "audio_s": 373.48,
+            "seconds": 4.57348149,
+            "throughput": 81.66207752597683,
+            "finish_gap_s": 0.490722575
+          },
+          {
+            "round": 2,
+            "audio_s": 373.48,
+            "seconds": 4.40328787,
+            "throughput": 84.81843818219407,
+            "finish_gap_s": 0.284265591
+          },
+          {
+            "round": 3,
+            "audio_s": 373.48,
+            "seconds": 4.338571484,
+            "throughput": 86.08363406649819,
+            "finish_gap_s": 0.349081408
+          },
+          {
+            "round": 4,
+            "audio_s": 373.48,
+            "seconds": 4.342964445,
+            "throughput": 85.99655943073235,
+            "finish_gap_s": 0.345213495
+          },
+          {
+            "round": 5,
+            "audio_s": 373.48,
+            "seconds": 4.353108906,
+            "throughput": 85.79615352265208,
+            "finish_gap_s": 0.297621156
+          },
+          {
+            "round": 6,
+            "audio_s": 373.48,
+            "seconds": 4.604974822,
+            "throughput": 81.10359218810947,
+            "finish_gap_s": 0.76717602
+          }
+        ],
+        "seconds": 4.36846231,
+        "throughput": 85.49461423646802,
+        "finish_gap_s": 0.345213495
+      },
+      "longest": {
+        "batches": [
+          {
+            "round": 0,
+            "audio_s": 373.48,
+            "seconds": 4.256757561,
+            "throughput": 87.73814215349908,
+            "finish_gap_s": 0.040303762
+          },
+          {
+            "round": 1,
+            "audio_s": 373.48,
+            "seconds": 4.248950607,
+            "throughput": 87.89935081492935,
+            "finish_gap_s": 0.033075635
+          },
+          {
+            "round": 2,
+            "audio_s": 373.48,
+            "seconds": 4.25295017,
+            "throughput": 87.81668843300838,
+            "finish_gap_s": 0.045532516
+          },
+          {
+            "round": 3,
+            "audio_s": 373.48,
+            "seconds": 4.246025305,
+            "throughput": 87.95990913200646,
+            "finish_gap_s": 0.042481171
+          },
+          {
+            "round": 4,
+            "audio_s": 373.48,
+            "seconds": 4.24628585,
+            "throughput": 87.9545120590504,
+            "finish_gap_s": 0.046130931
+          },
+          {
+            "round": 5,
+            "audio_s": 373.48,
+            "seconds": 4.246415951,
+            "throughput": 87.95181732304113,
+            "finish_gap_s": 0.025706574
+          },
+          {
+            "round": 6,
+            "audio_s": 373.48,
+            "seconds": 4.25490073,
+            "throughput": 87.77643092039894,
+            "finish_gap_s": 0.043344118
+          }
+        ],
+        "seconds": 4.248950607,
+        "throughput": 87.89935081492935,
+        "finish_gap_s": 0.042481171
+      }
+    },
+    "saving_s": 0.11170474900000027,
+    "wins": 7
+  },
+  "8": {
+    "workers": 8,
+    "threads": 2,
+    "changed": 0,
+    "policies": {
+      "random": {
+        "batches": [
+          {
+            "round": 0,
+            "audio_s": 373.48,
+            "seconds": 4.385320059,
+            "throughput": 85.1659616573496,
+            "finish_gap_s": 1.348337631
+          },
+          {
+            "round": 1,
+            "audio_s": 373.48,
+            "seconds": 4.216378026,
+            "throughput": 88.57839541354255,
+            "finish_gap_s": 0.682087132
+          },
+          {
+            "round": 2,
+            "audio_s": 373.48,
+            "seconds": 4.510258259,
+            "throughput": 82.80678811567805,
+            "finish_gap_s": 1.500703728
+          },
+          {
+            "round": 3,
+            "audio_s": 373.48,
+            "seconds": 4.220508731,
+            "throughput": 88.49170178390042,
+            "finish_gap_s": 0.957750659
+          },
+          {
+            "round": 4,
+            "audio_s": 373.48,
+            "seconds": 4.302137995,
+            "throughput": 86.81264999729513,
+            "finish_gap_s": 0.935496164
+          },
+          {
+            "round": 5,
+            "audio_s": 373.48,
+            "seconds": 4.465330896,
+            "throughput": 83.63993815879574,
+            "finish_gap_s": 0.809008072
+          },
+          {
+            "round": 6,
+            "audio_s": 373.48,
+            "seconds": 4.567609019,
+            "throughput": 81.76706860119282,
+            "finish_gap_s": 1.37105904
+          }
+        ],
+        "seconds": 4.385320059,
+        "throughput": 85.1659616573496,
+        "finish_gap_s": 0.957750659
+      },
+      "longest": {
+        "batches": [
+          {
+            "round": 0,
+            "audio_s": 373.48,
+            "seconds": 3.921464467,
+            "throughput": 95.2399296596763,
+            "finish_gap_s": 0.141076348
+          },
+          {
+            "round": 1,
+            "audio_s": 373.48,
+            "seconds": 3.906981591,
+            "throughput": 95.59297664988665,
+            "finish_gap_s": 0.151974949
+          },
+          {
+            "round": 2,
+            "audio_s": 373.48,
+            "seconds": 3.932201009,
+            "throughput": 94.97988509366155,
+            "finish_gap_s": 0.165464648
+          },
+          {
+            "round": 3,
+            "audio_s": 373.48,
+            "seconds": 3.928321144,
+            "throughput": 95.07369339455411,
+            "finish_gap_s": 0.165778919
+          },
+          {
+            "round": 4,
+            "audio_s": 373.48,
+            "seconds": 3.92875116,
+            "throughput": 95.06328723552957,
+            "finish_gap_s": 0.130977403
+          },
+          {
+            "round": 5,
+            "audio_s": 373.48,
+            "seconds": 3.998187805,
+            "throughput": 93.41232033496236,
+            "finish_gap_s": 0.180448848
+          },
+          {
+            "round": 6,
+            "audio_s": 373.48,
+            "seconds": 3.963040745,
+            "throughput": 94.2407671359937,
+            "finish_gap_s": 0.163004847
+          }
+        ],
+        "seconds": 3.92875116,
+        "throughput": 95.06328723552957,
+        "finish_gap_s": 0.163004847
+      }
+    },
+    "saving_s": 0.4638555919999998,
+    "wins": 7
+  },
+  "16": {
+    "workers": 16,
+    "threads": 1,
+    "changed": 0,
+    "policies": {
+      "random": {
+        "batches": [
+          {
+            "round": 0,
+            "audio_s": 373.48,
+            "seconds": 5.438092746,
+            "throughput": 68.67849031716386,
+            "finish_gap_s": 2.768052767
+          },
+          {
+            "round": 1,
+            "audio_s": 373.48,
+            "seconds": 5.015157836,
+            "throughput": 74.47023846768519,
+            "finish_gap_s": 2.101456553
+          },
+          {
+            "round": 2,
+            "audio_s": 373.48,
+            "seconds": 5.404678841,
+            "throughput": 69.10308845120886,
+            "finish_gap_s": 2.586920484
+          },
+          {
+            "round": 3,
+            "audio_s": 373.48,
+            "seconds": 4.822013231,
+            "throughput": 77.4531263412869,
+            "finish_gap_s": 2.178639171
+          },
+          {
+            "round": 4,
+            "audio_s": 373.48,
+            "seconds": 5.200001259,
+            "throughput": 71.82305953360924,
+            "finish_gap_s": 2.651053839
+          },
+          {
+            "round": 5,
+            "audio_s": 373.48,
+            "seconds": 5.302432381,
+            "throughput": 70.43559882786556,
+            "finish_gap_s": 2.259853057
+          },
+          {
+            "round": 6,
+            "audio_s": 373.48,
+            "seconds": 5.570050639,
+            "throughput": 67.05145504153828,
+            "finish_gap_s": 3.085693674
+          }
+        ],
+        "seconds": 5.302432381,
+        "throughput": 70.43559882786556,
+        "finish_gap_s": 2.586920484
+      },
+      "longest": {
+        "batches": [
+          {
+            "round": 0,
+            "audio_s": 373.48,
+            "seconds": 4.187469108,
+            "throughput": 89.18991170262743,
+            "finish_gap_s": 0.692842591
+          },
+          {
+            "round": 1,
+            "audio_s": 373.48,
+            "seconds": 4.179608674,
+            "throughput": 89.3576478399279,
+            "finish_gap_s": 0.632537819
+          },
+          {
+            "round": 2,
+            "audio_s": 373.48,
+            "seconds": 4.171014845,
+            "throughput": 89.54175755277132,
+            "finish_gap_s": 0.646698588
+          },
+          {
+            "round": 3,
+            "audio_s": 373.48,
+            "seconds": 4.19059796,
+            "throughput": 89.12331928878237,
+            "finish_gap_s": 0.705855009
+          },
+          {
+            "round": 4,
+            "audio_s": 373.48,
+            "seconds": 4.218426276,
+            "throughput": 88.53538631808011,
+            "finish_gap_s": 0.676444534
+          },
+          {
+            "round": 5,
+            "audio_s": 373.48,
+            "seconds": 4.201247931,
+            "throughput": 88.89739575809863,
+            "finish_gap_s": 0.673063583
+          },
+          {
+            "round": 6,
+            "audio_s": 373.48,
+            "seconds": 4.236167128,
+            "throughput": 88.1646046331343,
+            "finish_gap_s": 0.702753006
+          }
+        ],
+        "seconds": 4.19059796,
+        "throughput": 89.12331928878237,
+        "finish_gap_s": 0.676444534
+      }
+    },
+    "saving_s": 1.1011844499999999,
+    "wins": 7
+  }
+}

@@ -1,0 +1,652 @@
+{
+  "cpus": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "ids": [
+    81,
+    773,
+    342,
+    195,
+    216,
+    337,
+    605,
+    568,
+    335,
+    818,
+    51,
+    455,
+    753,
+    805,
+    731,
+    93
+  ],
+  "seed": 40113,
+  "rounds": 7,
+  "startup": [
+    {
+      "workers": 4,
+      "rank": 1,
+      "cpus": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "load_ns": 2340788598,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 4,
+      "rank": 3,
+      "cpus": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "load_ns": 2344733994,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 4,
+      "rank": 0,
+      "cpus": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "load_ns": 2360221194,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 4,
+      "rank": 2,
+      "cpus": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "load_ns": 2357527947,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 8,
+      "rank": 6,
+      "cpus": [
+        20,
+        21
+      ],
+      "load_ns": 2721214645,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 8,
+      "rank": 7,
+      "cpus": [
+        22,
+        23
+      ],
+      "load_ns": 2741567617,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 8,
+      "rank": 3,
+      "cpus": [
+        14,
+        15
+      ],
+      "load_ns": 2779377624,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 8,
+      "rank": 2,
+      "cpus": [
+        12,
+        13
+      ],
+      "load_ns": 2782420273,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 8,
+      "rank": 1,
+      "cpus": [
+        10,
+        11
+      ],
+      "load_ns": 2782373573,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 8,
+      "rank": 5,
+      "cpus": [
+        18,
+        19
+      ],
+      "load_ns": 2776644676,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 8,
+      "rank": 0,
+      "cpus": [
+        8,
+        9
+      ],
+      "load_ns": 2783641891,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 8,
+      "rank": 4,
+      "cpus": [
+        16,
+        17
+      ],
+      "load_ns": 2782126202,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 14,
+      "cpus": [
+        22
+      ],
+      "load_ns": 3471270470,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 13,
+      "cpus": [
+        21
+      ],
+      "load_ns": 3491372681,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 12,
+      "cpus": [
+        20
+      ],
+      "load_ns": 3502019471,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 6,
+      "cpus": [
+        14
+      ],
+      "load_ns": 3510062863,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 5,
+      "cpus": [
+        13
+      ],
+      "load_ns": 3511694893,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 15,
+      "cpus": [
+        23
+      ],
+      "load_ns": 3514815334,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 9,
+      "cpus": [
+        17
+      ],
+      "load_ns": 3513651896,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 11,
+      "cpus": [
+        19
+      ],
+      "load_ns": 3522787096,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 10,
+      "cpus": [
+        18
+      ],
+      "load_ns": 3519984078,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 3,
+      "cpus": [
+        11
+      ],
+      "load_ns": 3530318695,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 4,
+      "cpus": [
+        12
+      ],
+      "load_ns": 3526191138,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 7,
+      "cpus": [
+        15
+      ],
+      "load_ns": 3523746732,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 1,
+      "cpus": [
+        9
+      ],
+      "load_ns": 3527465076,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 0,
+      "cpus": [
+        8
+      ],
+      "load_ns": 3530133234,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 2,
+      "cpus": [
+        10
+      ],
+      "load_ns": 3527540327,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    },
+    {
+      "workers": 16,
+      "rank": 8,
+      "cpus": [
+        16
+      ],
+      "load_ns": 3597453312,
+      "text": "随着希腊知识的衰落，西方脱离了其希腊哲学和科学根源。"
+    }
+  ],
+  "groups": [
+    {
+      "round": -1,
+      "workers": 8,
+      "policy": "longest",
+      "load1": 5.96630859375,
+      "batch_ns": 3939884092
+    },
+    {
+      "round": -1,
+      "workers": 8,
+      "policy": "random",
+      "load1": 5.96630859375,
+      "batch_ns": 4405032451
+    },
+    {
+      "round": -1,
+      "workers": 16,
+      "policy": "random",
+      "load1": 6.77001953125,
+      "batch_ns": 5179131422
+    },
+    {
+      "round": -1,
+      "workers": 4,
+      "policy": "random",
+      "load1": 7.58935546875,
+      "batch_ns": 4610363227
+    },
+    {
+      "round": -1,
+      "workers": 4,
+      "policy": "longest",
+      "load1": 7.78271484375,
+      "batch_ns": 4279664453
+    },
+    {
+      "round": -1,
+      "workers": 16,
+      "policy": "longest",
+      "load1": 8.28076171875,
+      "batch_ns": 4221335282
+    },
+    {
+      "round": 0,
+      "workers": 16,
+      "policy": "random",
+      "load1": 8.97900390625,
+      "batch_ns": 5438092746
+    },
+    {
+      "round": 0,
+      "workers": 4,
+      "policy": "random",
+      "load1": 9.62158203125,
+      "batch_ns": 4368462310
+    },
+    {
+      "round": 0,
+      "workers": 8,
+      "policy": "random",
+      "load1": 9.8125,
+      "batch_ns": 4385320059
+    },
+    {
+      "round": 0,
+      "workers": 4,
+      "policy": "longest",
+      "load1": 10.30810546875,
+      "batch_ns": 4256757561
+    },
+    {
+      "round": 0,
+      "workers": 8,
+      "policy": "longest",
+      "load1": 10.76416015625,
+      "batch_ns": 3921464467
+    },
+    {
+      "round": 0,
+      "workers": 16,
+      "policy": "longest",
+      "load1": 10.76416015625,
+      "batch_ns": 4187469108
+    },
+    {
+      "round": 1,
+      "workers": 8,
+      "policy": "longest",
+      "load1": 11.263671875,
+      "batch_ns": 3906981591
+    },
+    {
+      "round": 1,
+      "workers": 8,
+      "policy": "random",
+      "load1": 11.56298828125,
+      "batch_ns": 4216378026
+    },
+    {
+      "round": 1,
+      "workers": 4,
+      "policy": "longest",
+      "load1": 11.75830078125,
+      "batch_ns": 4248950607
+    },
+    {
+      "round": 1,
+      "workers": 4,
+      "policy": "random",
+      "load1": 11.45703125,
+      "batch_ns": 4573481490
+    },
+    {
+      "round": 1,
+      "workers": 16,
+      "policy": "random",
+      "load1": 11.8212890625,
+      "batch_ns": 5015157836
+    },
+    {
+      "round": 1,
+      "workers": 16,
+      "policy": "longest",
+      "load1": 11.27490234375,
+      "batch_ns": 4179608674
+    },
+    {
+      "round": 2,
+      "workers": 16,
+      "policy": "random",
+      "load1": 10.53173828125,
+      "batch_ns": 5404678841
+    },
+    {
+      "round": 2,
+      "workers": 4,
+      "policy": "random",
+      "load1": 9.76806640625,
+      "batch_ns": 4403287870
+    },
+    {
+      "round": 2,
+      "workers": 4,
+      "policy": "longest",
+      "load1": 9.76806640625,
+      "batch_ns": 4252950170
+    },
+    {
+      "round": 2,
+      "workers": 8,
+      "policy": "random",
+      "load1": 9.30615234375,
+      "batch_ns": 4510258259
+    },
+    {
+      "round": 2,
+      "workers": 16,
+      "policy": "longest",
+      "load1": 9.68212890625,
+      "batch_ns": 4171014845
+    },
+    {
+      "round": 2,
+      "workers": 8,
+      "policy": "longest",
+      "load1": 10.2685546875,
+      "batch_ns": 3932201009
+    },
+    {
+      "round": 3,
+      "workers": 16,
+      "policy": "longest",
+      "load1": 10.7275390625,
+      "batch_ns": 4190597960
+    },
+    {
+      "round": 3,
+      "workers": 16,
+      "policy": "random",
+      "load1": 11.14990234375,
+      "batch_ns": 4822013231
+    },
+    {
+      "round": 3,
+      "workers": 4,
+      "policy": "random",
+      "load1": 10.6572265625,
+      "batch_ns": 4338571484
+    },
+    {
+      "round": 3,
+      "workers": 4,
+      "policy": "longest",
+      "load1": 10.5244140625,
+      "batch_ns": 4246025305
+    },
+    {
+      "round": 3,
+      "workers": 8,
+      "policy": "longest",
+      "load1": 10.5244140625,
+      "batch_ns": 3928321144
+    },
+    {
+      "round": 3,
+      "workers": 8,
+      "policy": "random",
+      "load1": 10.962890625,
+      "batch_ns": 4220508731
+    },
+    {
+      "round": 4,
+      "workers": 4,
+      "policy": "random",
+      "load1": 11.28662109375,
+      "batch_ns": 4342964445
+    },
+    {
+      "round": 4,
+      "workers": 4,
+      "policy": "longest",
+      "load1": 11.6640625,
+      "batch_ns": 4246285850
+    },
+    {
+      "round": 4,
+      "workers": 16,
+      "policy": "random",
+      "load1": 11.771484375,
+      "batch_ns": 5200001259
+    },
+    {
+      "round": 4,
+      "workers": 8,
+      "policy": "random",
+      "load1": 11.30908203125,
+      "batch_ns": 4302137995
+    },
+    {
+      "round": 4,
+      "workers": 16,
+      "policy": "longest",
+      "load1": 10.9638671875,
+      "batch_ns": 4218426276
+    },
+    {
+      "round": 4,
+      "workers": 8,
+      "policy": "longest",
+      "load1": 10.9638671875,
+      "batch_ns": 3928751160
+    },
+    {
+      "round": 5,
+      "workers": 8,
+      "policy": "random",
+      "load1": 11.046875,
+      "batch_ns": 4465330896
+    },
+    {
+      "round": 5,
+      "workers": 4,
+      "policy": "longest",
+      "load1": 11.36376953125,
+      "batch_ns": 4246415951
+    },
+    {
+      "round": 5,
+      "workers": 4,
+      "policy": "random",
+      "load1": 11.7353515625,
+      "batch_ns": 4353108906
+    },
+    {
+      "round": 5,
+      "workers": 16,
+      "policy": "random",
+      "load1": 11.67626953125,
+      "batch_ns": 5302432381
+    },
+    {
+      "round": 5,
+      "workers": 8,
+      "policy": "longest",
+      "load1": 11.70263671875,
+      "batch_ns": 3998187805
+    },
+    {
+      "round": 5,
+      "workers": 16,
+      "policy": "longest",
+      "load1": 11.806640625,
+      "batch_ns": 4201247931
+    },
+    {
+      "round": 6,
+      "workers": 4,
+      "policy": "random",
+      "load1": 11.18115234375,
+      "batch_ns": 4604974822
+    },
+    {
+      "round": 6,
+      "workers": 16,
+      "policy": "random",
+      "load1": 11.18115234375,
+      "batch_ns": 5570050639
+    },
+    {
+      "round": 6,
+      "workers": 16,
+      "policy": "longest",
+      "load1": 10.720703125,
+      "batch_ns": 4236167128
+    },
+    {
+      "round": 6,
+      "workers": 8,
+      "policy": "longest",
+      "load1": 10.720703125,
+      "batch_ns": 3963040745
+    },
+    {
+      "round": 6,
+      "workers": 4,
+      "policy": "longest",
+      "load1": 11.2236328125,
+      "batch_ns": 4254900730
+    },
+    {
+      "round": 6,
+      "workers": 8,
+      "policy": "random",
+      "load1": 11.3662109375,
+      "batch_ns": 4567609019
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "rapidfuzz": "3.14.3",
+  "count": 1890,
+  "fp32": {
+    "insert": 256,
+    "replace": 1057,
+    "delete": 1547
+  },
+  "int8": {
+    "insert": 263,
+    "replace": 1059,
+    "delete": 1541
+  }
+}

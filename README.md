@@ -4,8 +4,10 @@
 
 ## 小模型部署
 
+- [昇腾 310B1 上的 YOLOX-Nano 与 Tiny](orangepi-ascend-yolox/blog.md)从 ATC 编译到 pyACL 画框，按 5,000 张图片对照 CPU 与 NPU 的检测结果，拆分解码、传输、执行与后处理时间。[实机检测效果](orangepi-ascend-yolox/assets/examples.png) · [部署与复核](orangepi-ascend-yolox/README.md)
+- [鲲鹏上的 SenseVoiceSmall 普通话转写](kunpeng-sensevoice/blog.md)按 945 条录音核对动态量化前后的字错率，并在同一组 16 核上比较单进程和多进程。[试听羽毛例句](kunpeng-sensevoice/assets/feathers.wav) · [两种模型的转写](kunpeng-sensevoice/measurements/examples.json) · [部署与复核](kunpeng-sensevoice/README.md)
 - [在昇腾 310B1 上识别中文文本行](orangepi-ascend-ppocrv4/blog.md)使用同一份 PP-OCRv4 ONNX，对照板端 CPU 与两档静态 OM。可查看[实际输入与识别文本](orangepi-ascend-ppocrv4/assets/examples.png)，或直接运行[单行识别程序](orangepi-ascend-ppocrv4/scripts/read_line.py)。
-- [在鲲鹏上生成中文语音播报](kunpeng-kokoro-tts/blog.md)通过 Kokoro 预置音色比较 1、2、4、8 线程，提供[短句音频](kunpeng-kokoro-tts/assets/short.wav)和[长句音频](kunpeng-kokoro-tts/assets/long.wav)。两个项目可以各自独立复现。
+- [在鲲鹏上生成中文语音播报](kunpeng-kokoro-tts/blog.md)通过 Kokoro 预置音色比较 1、2、4、8 线程，提供[短句音频](kunpeng-kokoro-tts/assets/short.wav)和[长句音频](kunpeng-kokoro-tts/assets/long.wav)。
 
 ## 实验目录
 
@@ -33,8 +35,10 @@
 | 鲲鹏 TaiShan-v110 | AoS 与 SoA 内存布局、字段数与遍历顺序 | [技术博客](kunpeng-aos-soa/blog.md) | [项目说明](kunpeng-aos-soa/README.md) |
 | 昇腾 Ascend310B1 / Orange Pi AIpro | PP-OCRv4 中文行识别、CPU 与 NPU、输入宽度和 CTC | [技术博客](orangepi-ascend-ppocrv4/blog.md) | [项目说明](orangepi-ascend-ppocrv4/README.md) |
 | 鲲鹏 TaiShan-v110 | Kokoro 中文语音合成、线程数与实时率 | [技术博客](kunpeng-kokoro-tts/blog.md) | [项目说明](kunpeng-kokoro-tts/README.md) |
+| 昇腾 Ascend310B1 / Orange Pi AIpro | YOLOX 目标检测、OM 转换、整图延迟和召回率 | [技术博客](orangepi-ascend-yolox/blog.md) | [项目说明](orangepi-ascend-yolox/README.md) |
+| 鲲鹏 TaiShan-v110 | SenseVoiceSmall 普通话识别、动态量化、并发转写 | [技术博客](kunpeng-sensevoice/blog.md) | [项目说明](kunpeng-sensevoice/README.md) |
 
-共 22 个独立项目。各篇正文记录具体软硬件、应用输入或微基准、计时范围和适用边界。
+共 24 个独立项目。各篇正文记录具体软硬件、应用输入或微基准、计时范围和适用边界。
 
 ## 仓库结构
 
@@ -52,6 +56,7 @@ huawei-computing-practice/
 ├── kunpeng-crc32-interleave/
 ├── kunpeng-aos-soa/
 ├── kunpeng-kokoro-tts/
+├── kunpeng-sensevoice/
 ├── orangepi-ascend-onnx-om-lab/
 ├── orangepi-ascend-async-streams/
 ├── orangepi-ascend-resource-reuse/
@@ -62,7 +67,8 @@ huawei-computing-practice/
 ├── orangepi-ascend-graph-preprocessing/
 ├── orangepi-ascend-dynamic-batch/
 ├── orangepi-ascend-model-handoff/
-└── orangepi-ascend-ppocrv4/
+├── orangepi-ascend-ppocrv4/
+└── orangepi-ascend-yolox/
 ```
 
 各项目都是普通目录，一次克隆即可获取完整公开内容：
@@ -75,6 +81,8 @@ cd huawei-computing-practice
 阅读相应项目 README 后运行其验证或复现脚本。鲲鹏项目的已保存数值结果可用普通电脑上的 Python 复核；重新执行硬件实验需要相应 AArch64 环境。昇腾项目重新推理需要匹配目标设备的 CANN，并在目标环境生成模型。
 
 ## 公开材料与原始记录
+
+YOLOX 项目提供数值标注、四份逐框预测、COCOeval 计数和 3,456 条正式请求。SenseVoiceSmall 项目提供 1,890 份转写、1,120 条正式串行请求、640 个并发对照任务、1,344 个入队顺序对照任务和四条授权试听。两者都可以单独在项目根目录运行 `python -B scripts/verify.py` 离线复核，模型由各自下载脚本获取并校验。
 
 公开目录包含正文、配图、源码、复现步骤及脱敏后的数值结果。连接配置、凭证、个人目录、完整机器环境日志和板端模型二进制不作为本次新增公开材料上传；原始实验材料保留在本地及相应实验设备。各项目的公开版说明列出了具体范围。
 

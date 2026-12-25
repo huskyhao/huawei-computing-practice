@@ -1,0 +1,69 @@
+{
+  "all": {
+    "count": 945,
+    "chars": 35655,
+    "seconds": 11065.18,
+    "fp32": {
+      "edits": 2860,
+      "cer": 8.02131538353667,
+      "exact": 341
+    },
+    "int8": {
+      "edits": 2863,
+      "cer": 8.0297293507222,
+      "exact": 343
+    },
+    "improved": 64,
+    "worse": 64,
+    "tied": 817,
+    "delta_pp": 0.008413967185527976,
+    "identical": 785
+  },
+  "han": {
+    "count": 654,
+    "chars": 22221,
+    "seconds": 7241.08,
+    "fp32": {
+      "edits": 765,
+      "cer": 3.4426893479141354,
+      "exact": 290
+    },
+    "int8": {
+      "edits": 759,
+      "cer": 3.415687862832456,
+      "exact": 296
+    },
+    "improved": 42,
+    "worse": 29,
+    "tied": 583,
+    "delta_pp": -0.02700148508167949,
+    "identical": 565
+  },
+  "mixed": {
+    "count": 291,
+    "chars": 13434,
+    "seconds": 3824.1,
+    "fp32": {
+      "edits": 2095,
+      "cer": 15.59475956528212,
+      "exact": 51
+    },
+    "int8": {
+      "edits": 2104,
+      "cer": 15.661753759118653,
+      "exact": 47
+    },
+    "improved": 22,
+    "worse": 35,
+    "tied": 234,
+    "delta_pp": 0.06699419383653417,
+    "identical": 220
+  },
+  "bootstrap": {
+    "clusters": 349,
+    "repetitions": 2000,
+    "seed": 40111,
+    "low": -0.07259001161440186,
+    "high": 0.08537279453614115
+  }
+}

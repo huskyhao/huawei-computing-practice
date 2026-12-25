@@ -1,0 +1,46 @@
+{
+  "model": "tiny",
+  "command": [
+    "atc",
+    "--framework=5",
+    "--model=../../models/tiny.onnx",
+    "--input_format=NCHW",
+    "--input_shape=images:1,3,416,416",
+    "--soc_version=Ascend310B1",
+    "--output=../../models/tiny"
+  ],
+  "cwd": "logs/atc_tiny",
+  "onnx_sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7",
+  "om_sha256": "98c54e70c981992481a20aedab13ddf464556d3e5f4ce949c290d310a1060ed7",
+  "compile_ns": 231129055868,
+  "onnx_bytes": 20219662,
+  "om_bytes": 10990739,
+  "opset": 11,
+  "shapes": [
+    [
+      1,
+      3,
+      416,
+      416
+    ],
+    [
+      1,
+      3549,
+      85
+    ]
+  ],
+  "node_types": {
+    "Slice": 8,
+    "Concat": 18,
+    "Conv": 83,
+    "Sigmoid": 80,
+    "Mul": 74,
+    "Add": 7,
+    "MaxPool": 3,
+    "Resize": 2,
+    "Reshape": 3,
+    "Transpose": 1
+  },
+  "initializer_elements": 5047209,
+  "grouped_conv": 0
+}

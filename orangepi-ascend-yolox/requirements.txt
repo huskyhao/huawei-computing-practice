@@ -1,0 +1,6 @@
+# Supplemental packages for a CANN-compatible Python 3.10 environment with NumPy 1.24.0
+onnxruntime==1.18.1
+flatbuffers==24.3.25
+coloredlogs==15.0.1
+humanfriendly==10.0
+opencv-python-headless==4.10.0.84

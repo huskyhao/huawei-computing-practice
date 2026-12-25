@@ -5,6 +5,7 @@ kunpeng-branch-patterns/** -text
 kunpeng-crc32-interleave/** -text
 kunpeng-demand-paging/** -text
 kunpeng-kokoro-tts/** -text
+kunpeng-sensevoice/** -text
 kunpeng-memory-level-parallelism/** -text
 kunpeng-transpose-blocking/** -text
 orangepi-ascend-event-dependency/** -text
@@ -15,6 +16,7 @@ orangepi-ascend-memcpy-synchronization/** -text
 orangepi-ascend-model-handoff/** -text
 orangepi-ascend-ppocrv4/** -text
 orangepi-ascend-precision-modes/** -text
+orangepi-ascend-yolox/** -text
 
 # These original CSV and corpus records use CRLF covered by their digests.
 kunpeng-kokoro-tts/measurements/formal/requests.csv whitespace=cr-at-eol
