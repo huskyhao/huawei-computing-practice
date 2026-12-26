@@ -1,0 +1,242 @@
+[
+  {
+    "name": "photo01",
+    "commons_id": 73808831,
+    "page": "https://commons.wikimedia.org/?curid=73808831",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "20515a74f16d6c9ab125dc7358eed5e8706a8539",
+    "original_sha256": "15bffb703f5b2e90540aab49b268d4d0fbd34cc29bb4aed63f7a2d3b00a10200",
+    "snapshot_sha256": "31141e777b65590270dde726bb02ec0e7b2d7624a459b98426b418799eba83f9"
+  },
+  {
+    "name": "photo02",
+    "commons_id": 40321466,
+    "page": "https://commons.wikimedia.org/?curid=40321466",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "953a40ed52bb12c3576eff386b6064629305b329",
+    "original_sha256": "70bfa378c9adc73644032e3a583e4d36ec91f40d85544d8f8121ab7fcbf6d66c",
+    "snapshot_sha256": "73baf1767d34b2852bf417de8dfeebbe4788f7ab6b4d1265ce12e3b8483bec37"
+  },
+  {
+    "name": "photo03",
+    "commons_id": 53217489,
+    "page": "https://commons.wikimedia.org/?curid=53217489",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "8fac5cc61f9cc366cdbae3e4d79e3b84e7593617",
+    "original_sha256": "0852004bdd074ed8e6f66b64cd9abfa5a19d5a1faac6b6357ff54087197c55be",
+    "snapshot_sha256": "705617c938c44781cef114cf99d48fb46ca397ea95d9725a9d2eba43d9ca6980"
+  },
+  {
+    "name": "photo04",
+    "commons_id": 73691225,
+    "page": "https://commons.wikimedia.org/?curid=73691225",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "fd724ac9cf15c43aeb95fef71955c8981ab0b18e",
+    "original_sha256": "16ecb0b9df129500eacc729bf00d8ac26698739e275959ad9dfa51fd082c4bfa",
+    "snapshot_sha256": "56f1ced353f675e64d438cd5c440d6a927ad436d8980d8fbcf478788d0d09127"
+  },
+  {
+    "name": "photo05",
+    "commons_id": 74182792,
+    "page": "https://commons.wikimedia.org/?curid=74182792",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "f0d1cf14ea86f356ae43c7c27118ad7a7ff1d39b",
+    "original_sha256": "291a4e03a17088c7660264a2c8f65c0550b8b57cedac6ad82927be12afb6d9b3",
+    "snapshot_sha256": "b0c81dbcb33503ac3d4c5f5fe33fd8243971fcc655742177a6ad5e86cd83f2d6"
+  },
+  {
+    "name": "photo06",
+    "commons_id": 69909947,
+    "page": "https://commons.wikimedia.org/?curid=69909947",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "c3af969b7aacda8a48b673e423b60da11a06246f",
+    "original_sha256": "76bddfa3a65de7046d0916e7431af853b642abcab0ec320b20c9614cb69085c5",
+    "snapshot_sha256": "7c18593a00a367743c52821e2f04b97b8652ce9a3bea54fcadc839ef3788002c"
+  },
+  {
+    "name": "photo07",
+    "commons_id": 93259295,
+    "page": "https://commons.wikimedia.org/?curid=93259295",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "999e56c5dec7ba7bd08db6d607a1014dfb7d0237",
+    "original_sha256": "0f19e75b4738beb59ea81ed41e8c09b841efdc3f16bb0212e09ff581563b28aa",
+    "snapshot_sha256": "4bb875a45ae45cc336c14bfa72aa7d48d545275d7c9a411d29f499c0dc598db7"
+  },
+  {
+    "name": "photo08",
+    "commons_id": 30539209,
+    "page": "https://commons.wikimedia.org/?curid=30539209",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "b5f71fc418403768f31d439eb24720df1158645f",
+    "original_sha256": "406ba87051fcf163a2aa039fc3a16b742eeda3be698de47d7b658a70b32c20d3",
+    "snapshot_sha256": "71bacbbf6a9a6a6f0ccbcf7689b82775489fc5f0d83c60f8f0d707cef2e28f7a"
+  },
+  {
+    "name": "photo09",
+    "commons_id": 81476074,
+    "page": "https://commons.wikimedia.org/?curid=81476074",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "b128433a06442e5ee4fbe85319a9676649d90806",
+    "original_sha256": "8c2cec299d1fd5777a31961357a2daa01a14bf34320a7ed4047b957fb40a4516",
+    "snapshot_sha256": "5ce504f3e051a0b6334e14195bac0b33a3bf622ebc714d1ec71958d6b069f003"
+  },
+  {
+    "name": "photo10",
+    "commons_id": 60497605,
+    "page": "https://commons.wikimedia.org/?curid=60497605",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "9f023ed4d1cdeebca78c9277fdfcf234fa17c833",
+    "original_sha256": "1c65b9d8496a45c601758c431a975aacde2af2a378f6eecdd9cc02a153fed345",
+    "snapshot_sha256": "9c4ce5b5d9732dec32c8d2ac3e8820fa6aba421ac0ed9e8fb947e95aaf91c20a"
+  },
+  {
+    "name": "photo11",
+    "commons_id": 71443151,
+    "page": "https://commons.wikimedia.org/?curid=71443151",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "e6319232c13722891d3f2b2ce9ccaf282c44889a",
+    "original_sha256": "f742037baebbba4f91748cd99c37772a61e45eb9c02c2b43ecc96c0b7aa17925",
+    "snapshot_sha256": "db8fe0a29ab42c1cd752096f301e087de6fc346d4bd965086f95daa677bfd670"
+  },
+  {
+    "name": "photo12",
+    "commons_id": 86907217,
+    "page": "https://commons.wikimedia.org/?curid=86907217",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "515f59d6a4045cd70e9eb7aec3df39a90f1b4be0",
+    "original_sha256": "c18abc498355132faca630558e6eb9735c38c07668cd60d371ff21fd19545cc3",
+    "snapshot_sha256": "c6c7f4cc316a550c7594bff0f457d4021ff358e7d2dbbbc6057ac44556633356"
+  },
+  {
+    "name": "photo13",
+    "commons_id": 63978426,
+    "page": "https://commons.wikimedia.org/?curid=63978426",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "68b3ecbe5382b96541973d4969f6e61645edb6d3",
+    "original_sha256": "a31a0b441d405efcb6505124a221d38fc979ebd694aeaf08034ce986abbc1af0",
+    "snapshot_sha256": "e3e3ef282778ee20b480bb25fc1232035206b66088665c7cdbbdae895bf61a58"
+  },
+  {
+    "name": "photo14",
+    "commons_id": 57061466,
+    "page": "https://commons.wikimedia.org/?curid=57061466",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "085a43ccb02de3d14dc22e50fd6142158f44b877",
+    "original_sha256": "cd69647fd51e66980b0cb456110078f2e6a1e079d070484f8711fe70910a17a5",
+    "snapshot_sha256": "f1633f1a3e90534652d08095c892fbeb1f2e5b84fb8ee393ee84303a83d04e0f"
+  },
+  {
+    "name": "photo15",
+    "commons_id": 165445534,
+    "page": "https://commons.wikimedia.org/?curid=165445534",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "802776f2d455a36eab31c7ead3b4c7c829871731",
+    "original_sha256": "9bb9f99f859b672ae403308595f3286960e1e9fb970a5fcb4c1491a4bc1413dd",
+    "snapshot_sha256": "8896ecdbf17577c9dfef6be3e481938a30cf0794c70c70b0d9a9a68dd7dabacf"
+  },
+  {
+    "name": "photo16",
+    "commons_id": 147607145,
+    "page": "https://commons.wikimedia.org/?curid=147607145",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "dcc5fa45edb5b717d2262e318efd4f054ba2a4a0",
+    "original_sha256": "fb9fef055a4f3273050aed361b153e0b3eadc5b520e622161aa17bc2e8f2fa35",
+    "snapshot_sha256": "50dc8929e13e57b1db944ad7765525c12e56bd085c24267d39c7e637cdbe671f"
+  },
+  {
+    "name": "photo17",
+    "commons_id": 73790587,
+    "page": "https://commons.wikimedia.org/?curid=73790587",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "1090ba499a5200182ed55e2923681f1247d65328",
+    "original_sha256": "2a12173913131946f2b0352250eb250a18ad2da1422f094f1e042f2c61b08a48",
+    "snapshot_sha256": "a8fcec9770d9376f91237917d068b6bde5b8c3d0bb734cf2775d413f08516a54"
+  },
+  {
+    "name": "photo18",
+    "commons_id": 202969126,
+    "page": "https://commons.wikimedia.org/?curid=202969126",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "be66e481d830a3cb11a4fa8ab29510205439e00f",
+    "original_sha256": "e33cf7cf3d20ba852295eadfa72c6bb7b514d204c83896551abe9fc757ca9c64",
+    "snapshot_sha256": "6ff3d0965fb207a7b535a379e359e79763f6da05fc6f864f443621ea09106a75"
+  },
+  {
+    "name": "photo19",
+    "commons_id": 99574369,
+    "page": "https://commons.wikimedia.org/?curid=99574369",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "bef259c8734e7dea1f2070f176d6d36ca47061a9",
+    "original_sha256": "ad3d4268258d867c38652ce098015d4ef31056a57a119482312c1ccebe170a91",
+    "snapshot_sha256": "807f7d224267be443aadee777d0640d3a9fb418a5302c80b7f3ee3a89e4a3eec"
+  },
+  {
+    "name": "photo20",
+    "commons_id": 71326034,
+    "page": "https://commons.wikimedia.org/?curid=71326034",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "2ed64550e30943c4f98d25d34ccdb31e5625fd27",
+    "original_sha256": "c1a32d1d5ee87121d73cd7bd5f03eff495f40d3407980bf0ad3acc00189ffe56",
+    "snapshot_sha256": "cff1049482d3b7f20cfcf980a5bc5becfaf98dd9dde4da96a78019b63c02bbee"
+  },
+  {
+    "name": "photo21",
+    "commons_id": 128190693,
+    "page": "https://commons.wikimedia.org/?curid=128190693",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "aa768f0ebf5bb057c26892cf05285f20be5fdd3d",
+    "original_sha256": "699e6bdaf8d30ad47c706567f275e020749d84873a273224c53d12887229b4f7",
+    "snapshot_sha256": "97615b8cb31f3604297f8c61c85ed71e02eea8fbb6a866e82e6d69dbaa317518"
+  },
+  {
+    "name": "photo22",
+    "commons_id": 81474348,
+    "page": "https://commons.wikimedia.org/?curid=81474348",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "19ec6c6d9c93fe8cf151376ff4dd7a29c478de49",
+    "original_sha256": "ef0c4054c84f30c156c888593b65228af3a16335c5f802a37f95270230814707",
+    "snapshot_sha256": "5ba494f0a59de7a8f6d027d4c58e12d453d0c70babd049389808357074b12563"
+  },
+  {
+    "name": "photo23",
+    "commons_id": 73645951,
+    "page": "https://commons.wikimedia.org/?curid=73645951",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "80e30cd9cfdb138ff98dfd7d49169fa71e0f58c6",
+    "original_sha256": "27be43fd0dbbc85a02b4db05412f39cd95deb447113e56a1e8e1f6f0bd231a02",
+    "snapshot_sha256": "c3b3c959625e67aa63df0c87d91e65f4d884ab680f7c51efd5a13e9764b279c4"
+  },
+  {
+    "name": "photo24",
+    "commons_id": 130201917,
+    "page": "https://commons.wikimedia.org/?curid=130201917",
+    "license": "CC0",
+    "attribution_required": false,
+    "original_sha1": "89837437916a86b71504825e50c7dbd08a3ad879",
+    "original_sha256": "074f7d2cf830121860077e10f3831492e61863cfa6ed6ddb6f5926a79c05b318",
+    "snapshot_sha256": "882f2188de06927683faded7b2fee8dc9970b5b338a6291cae68ea3d67527515"
+  }
+]

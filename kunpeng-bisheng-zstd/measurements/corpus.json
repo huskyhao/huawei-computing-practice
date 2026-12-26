@@ -1,0 +1,18 @@
+{
+  "source": {
+    "tar": "source.tar",
+    "files": 4808,
+    "raw_bytes": 106151302,
+    "bytes": 109895680,
+    "sha256": "f50a7be8100e8ba5669f649f35e072660094f06cbb3205868ac537a7e552447d",
+    "manifest_sha256": "000b292a4f1e6fc93c1c674252dcaeeff0190a3555a8394273aa24c40ab223a3"
+  },
+  "objects": {
+    "tar": "objects.tar",
+    "files": 183,
+    "raw_bytes": 63100872,
+    "bytes": 63252480,
+    "sha256": "dec95d2afddc2018ba023348b9c62b461c39f4789e3ffbd52a9167ba0f380b3c",
+    "manifest_sha256": "df8817f9993c2ea01edd392018b9d1ce9ebd086a5112a5bc7ee62c0d42189376"
+  }
+}

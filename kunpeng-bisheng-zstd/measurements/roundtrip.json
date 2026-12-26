@@ -1,0 +1,15 @@
+{
+  "encoder": "bs3",
+  "decoder": "gcc3",
+  "encoder_sha256": "faff03461db248a552200961a9a4430f8e74427f75ebb8df69b4da671d3c9f60",
+  "decoder_sha256": "929f72b9a2df68441b29f03fe77c0281974bd7fe1bd99d3168ccca3ef116c4c6",
+  "verified_files": 637,
+  "rc": 0,
+  "tar_bytes": 8919040,
+  "compressed_bytes": 2285175,
+  "sha256": {
+    "src.tar": "612742bf82b51f84c210cbca2c909be5416bf7d16513e731a6405cbb3b21d3ae",
+    "restore.tar": "612742bf82b51f84c210cbca2c909be5416bf7d16513e731a6405cbb3b21d3ae",
+    "src.tar.zst": "8b93e9deeb05363771492cff26f8e6209bb3d7e6fd47aef7646d64e1066b5b38"
+  }
+}

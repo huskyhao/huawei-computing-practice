@@ -1,0 +1,88 @@
+{
+  "corpus": {
+    "source": {
+      "tar": "source.tar",
+      "files": 4808,
+      "raw_bytes": 106151302,
+      "bytes": 109895680,
+      "sha256": "f50a7be8100e8ba5669f649f35e072660094f06cbb3205868ac537a7e552447d",
+      "manifest_sha256": "000b292a4f1e6fc93c1c674252dcaeeff0190a3555a8394273aa24c40ab223a3"
+    },
+    "objects": {
+      "tar": "objects.tar",
+      "files": 183,
+      "raw_bytes": 63100872,
+      "bytes": 63252480,
+      "sha256": "dec95d2afddc2018ba023348b9c62b461c39f4789e3ffbd52a9167ba0f380b3c",
+      "manifest_sha256": "df8817f9993c2ea01edd392018b9d1ce9ebd086a5112a5bc7ee62c0d42189376"
+    }
+  },
+  "upstream": true,
+  "programs": {
+    "gcc2": {
+      "raw_cli": "8f4612025d659f1ccdefd759b8a1a1ba21b9c5fac3d00a5f571c046bd5cb7fa2",
+      "cli": "97541bf3e01606f04ec0029e7106de6ac8d9a9446eeac7b8f2562e10ec3fd796",
+      "mem": "30aa092f523e5771a564dec740e6549f3eafce7e96ad8b89889bdae1041a4551",
+      "lib": "74f517c4ae53fb057ab6bc7faac533e375bf5fb4d2a6df4eba83605785b50ce7",
+      "embedded": [
+        "programs/fileio.c",
+        "programs/fileio_asyncio.c",
+        "programs/util.c"
+      ],
+      "mapped": [
+        "programs/fileio.c",
+        "programs/fileio_asyncio.c",
+        "programs/util.c"
+      ]
+    },
+    "gcc3": {
+      "raw_cli": "2cfb24a4a98ffd1c741d09538449c5f22b7939436606b85200ae99b97fde0e8a",
+      "cli": "929f72b9a2df68441b29f03fe77c0281974bd7fe1bd99d3168ccca3ef116c4c6",
+      "mem": "122d1a2b0a3302fdfdd6bc62ec1b0bd59d2ec161ddbe243045331e522ed545ee",
+      "lib": "a571364f1c633ea9737126237b185f93c2d5a55ca203cc02ca6bbd1a2f1a04bc",
+      "embedded": [
+        "programs/fileio.c",
+        "programs/fileio_asyncio.c",
+        "programs/util.c"
+      ],
+      "mapped": [
+        "programs/fileio.c",
+        "programs/fileio_asyncio.c",
+        "programs/util.c"
+      ]
+    },
+    "bs2": {
+      "raw_cli": "62afa9b65111f3e696a2292fffd8ab0d86f39ffc29a2e929e3dd151da439bd79",
+      "cli": "8eb70687e40f78c4f5c24e946f02201e513782372a28292bf2a5352744b6e192",
+      "mem": "bd2fefbd8d02ef181d46d1e61ea7a33ba9f59cc6222bba9720e1f4f88ad71c71",
+      "lib": "49423f3a47afea3c4c8e8d766cbe37e2e801ad99bc802c2fa43ba01bf6ca1ec5",
+      "embedded": [
+        "programs/fileio.c",
+        "programs/fileio_asyncio.c",
+        "programs/util.c"
+      ],
+      "mapped": [
+        "programs/fileio.c",
+        "programs/fileio_asyncio.c",
+        "programs/util.c"
+      ]
+    },
+    "bs3": {
+      "raw_cli": "f4c0dd4addfae8d49bbaa41e786e77cf44ef8f445fb515051f13d911de25629b",
+      "cli": "faff03461db248a552200961a9a4430f8e74427f75ebb8df69b4da671d3c9f60",
+      "mem": "8addef2423ddac00819295432d49c957bcf55b9872af85b4c556b9846099f9b6",
+      "lib": "b6bacc8ff8a9201789620ed9883948f3f85f43e966684f1671359ce2d223ad78",
+      "embedded": [
+        "programs/fileio.c",
+        "programs/fileio_asyncio.c",
+        "programs/util.c"
+      ],
+      "mapped": [
+        "programs/fileio.c",
+        "programs/fileio_asyncio.c",
+        "programs/util.c"
+      ]
+    }
+  },
+  "trials": 72
+}

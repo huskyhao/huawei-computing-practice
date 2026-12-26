@@ -1,0 +1,120 @@
+{
+  "model": {
+    "backend": "npu",
+    "soc": "Ascend310B1",
+    "run_mode": 0,
+    "init_rc": 0,
+    "load_rc": 0,
+    "init_ns": 1056918560,
+    "load_ns": 238065265,
+    "ready_ns": 1295866007,
+    "input": [
+      1,
+      3,
+      160,
+      160
+    ],
+    "output": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "sha256": "055aea59f959426ff1a58d0e311ffec660153f6d1811145178686fef2203b5ae",
+    "input_bytes": 307200,
+    "output_bytes": 4915200
+  },
+  "calls": 8,
+  "checks": [
+    {
+      "case": "alpha",
+      "output": [
+        604,
+        300
+      ],
+      "mode": "RGBA",
+      "verified": "alpha",
+      "input_sha256": "f90d8ab126cc4b85de414360f0018ae227b5fe6a4fd3e446c07d1b33b641bf83",
+      "width": 151,
+      "height": 75,
+      "tiles": 2,
+      "pad": 16,
+      "whole": false,
+      "input_pixels": 51200,
+      "ns": 137512067,
+      "cpu_ns": 98451213,
+      "rss_kib": 569872,
+      "sha256": "c74c73e0014aa29415a15b774d74ff34e289a2e214a5b99f6e6fe706c9ff6b5b",
+      "png_bytes": 517100,
+      "execute_rc": 0,
+      "decode": 922474,
+      "tile": 1683384,
+      "copy_in": 295421,
+      "execute": 38866131,
+      "copy_out": 7417358,
+      "stitch": 10902813,
+      "encode": 77332213,
+      "other": 92273
+    },
+    {
+      "case": "orientation",
+      "output": [
+        300,
+        604
+      ],
+      "mode": "RGB",
+      "verified": "rotated_rgb",
+      "input_sha256": "68c73c2b1f92b08d852d037238409149f1fb7d32a1358fa718dad9a0ce3c74d3",
+      "width": 75,
+      "height": 151,
+      "tiles": 2,
+      "pad": 16,
+      "whole": false,
+      "input_pixels": 51200,
+      "ns": 103286121,
+      "cpu_ns": 64737900,
+      "rss_kib": 571184,
+      "sha256": "b3558bf859226efaed60079d6ffd425ce2f9a3d9d0c301780f1235739d7c6f02",
+      "png_bytes": 415316,
+      "execute_rc": 0,
+      "decode": 1277106,
+      "tile": 1368376,
+      "copy_in": 320173,
+      "execute": 38739816,
+      "copy_out": 3185868,
+      "stitch": 10338033,
+      "encode": 47968538,
+      "other": 88211
+    },
+    {
+      "case": "palette",
+      "output": [
+        604,
+        300
+      ],
+      "mode": "RGBA",
+      "verified": "alpha",
+      "input_sha256": "421b0a44991a7495edebe63b13f808fe2307076e0d1df66938a36f3b554b681f",
+      "width": 151,
+      "height": 75,
+      "tiles": 2,
+      "pad": 16,
+      "whole": false,
+      "input_pixels": 51200,
+      "ns": 146450388,
+      "cpu_ns": 100019711,
+      "rss_kib": 572240,
+      "sha256": "3ec35b149b777861c994fd9bc7107534b35e502922c2edc257874c51d5dbea94",
+      "png_bytes": 431148,
+      "execute_rc": 0,
+      "decode": 1030101,
+      "tile": 1391273,
+      "copy_in": 304610,
+      "execute": 38711566,
+      "copy_out": 2989009,
+      "stitch": 9731732,
+      "encode": 92209012,
+      "other": 83085
+    }
+  ]
+}

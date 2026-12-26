@@ -1,0 +1,56 @@
+{
+  "cpu": "TaiShan-v110",
+  "arch": "aarch64",
+  "os": "NixOS 26.05",
+  "kernel": "6.12.111",
+  "sockets": 2,
+  "cores_per_socket": 48,
+  "threads_per_core": 1,
+  "numa_cpus": [
+    "0-23",
+    "24-47",
+    "48-71",
+    "72-95"
+  ],
+  "cpus_allowed": "0-95",
+  "mems_allowed": "0-3",
+  "cpu_max": "max 100000",
+  "memory_max": "max",
+  "cache": {
+    "l1i_kib_per_core": 64,
+    "l1d_kib_per_core": 64,
+    "l2_kib_per_core": 512,
+    "l3_aggregate_mib": 192,
+    "l3_instances": 4
+  },
+  "before": {
+    "memory_gib_rounded": 172,
+    "available_gib_rounded": 152,
+    "filesystem": "XFS",
+    "rota": 1,
+    "free_gib_rounded": 350,
+    "load_avg": [
+      0.15,
+      0.17,
+      0.28
+    ]
+  },
+  "libc": "glibc 2.40",
+  "binutils": "2.44",
+  "make": "4.4.1",
+  "python": "3.12.10",
+  "numactl": "2.0.18",
+  "gcc": "14.3.0",
+  "bisheng": "BiSheng Enterprise 4.2.0.B009 clang version 17.0.6 (958fd14d28f0)",
+  "target": "aarch64-unknown-linux-gnu",
+  "zstd": "1.5.7",
+  "revision": "f8745da6ff1ad1e7bab384bd1f9d742439278e99",
+  "cpython": "3.13.5",
+  "build_cores": "4-11",
+  "runtime_single_cpu": 4,
+  "maximum_workers": 16,
+  "membind": 0,
+  "nice": 10,
+  "perf_event_paranoid": 2,
+  "perf_cli": false
+}

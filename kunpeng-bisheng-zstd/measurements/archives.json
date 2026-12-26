@@ -1,0 +1,21 @@
+{
+  "pins": {
+    "Python-3.13.5.tar.xz": "93e583f243454e6e9e4588ca2c2662206ad961659863277afcdb96801647d640",
+    "zstd-1.5.7.tar.gz": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+    "primary.xml.gz": "84acd61384f614578e9898b4fc40c82a02b9e338c93f29f37078a6219439ee0d",
+    "BiShengCompiler-4.2.0-1.aarch64.rpm": "65f11a45d346967ca48514a496bdfeadc77c0346a0db96fc12d9040d0a4027aa"
+  },
+  "zstd_files": 637,
+  "units": 41,
+  "cpython_files": 4808,
+  "tars": {
+    "source": {
+      "files": 4808,
+      "sha256": "f50a7be8100e8ba5669f649f35e072660094f06cbb3205868ac537a7e552447d"
+    },
+    "objects": {
+      "files": 183,
+      "sha256": "dec95d2afddc2018ba023348b9c62b461c39f4789e3ffbd52a9167ba0f380b3c"
+    }
+  }
+}

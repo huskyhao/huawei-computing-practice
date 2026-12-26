@@ -1,0 +1,270 @@
+{
+  "cpu": {
+    "backend": "cpu",
+    "provider": "CPUExecutionProvider",
+    "ort": "1.18.1",
+    "threads": 2,
+    "load_ns": 28749798,
+    "ready_ns": 28749798,
+    "sha256": "fdd85ffa03d6a07f926b17d2d8c19b7fb46f073280a0bfa13a6bc0adc3f13264"
+  },
+  "npu": {
+    "backend": "npu",
+    "soc": "Ascend310B1",
+    "run_mode": 0,
+    "init_rc": 0,
+    "load_rc": 0,
+    "init_ns": 1025609715,
+    "load_ns": 224873142,
+    "ready_ns": 1251452829,
+    "input": [
+      1,
+      3,
+      160,
+      160
+    ],
+    "output": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "sha256": "30fa657cea01d80e2eb2042d229624c1acf7851854731eb1e05bd1e6534a529a",
+    "input_bytes": 307200,
+    "output_bytes": 4915200
+  },
+  "execute_rc": 0,
+  "cpu_ns": [
+    0,
+    1760663218,
+    0
+  ],
+  "npu_ns": [
+    173461,
+    18924154,
+    4085081
+  ],
+  "cpu_torch": {
+    "mae": 4.3408249969919176e-07,
+    "max": 4.887580871582031e-06,
+    "p99": 1.7881393432617188e-06,
+    "pixel_mae": 0.00010335286458333333,
+    "pixel_max": 1,
+    "changed": 127
+  },
+  "npu_cpu": {
+    "mae": 0.001086397438103101,
+    "max": 0.010599076747894287,
+    "p99": 0.0046465396881103516,
+    "pixel_mae": 0.2716796875,
+    "pixel_max": 3,
+    "changed": 328264
+  },
+  "npu_torch": {
+    "mae": 0.0010863978184242266,
+    "max": 0.010596990585327148,
+    "p99": 0.004646361470222474,
+    "pixel_mae": 0.27168212890625,
+    "pixel_max": 3,
+    "changed": 328273
+  },
+  "repeat": {
+    "mae": 0.0,
+    "max": 0.0,
+    "p99": 0.0,
+    "pixel_mae": 0.0,
+    "pixel_max": 0,
+    "changed": 0
+  },
+  "colors": {
+    "torch": [
+      [
+        255,
+        7,
+        23
+      ],
+      [
+        16,
+        228,
+        20
+      ],
+      [
+        28,
+        9,
+        241
+      ]
+    ],
+    "cpu": [
+      [
+        255,
+        7,
+        23
+      ],
+      [
+        16,
+        228,
+        20
+      ],
+      [
+        28,
+        9,
+        241
+      ]
+    ],
+    "npu": [
+      [
+        255,
+        7,
+        23
+      ],
+      [
+        16,
+        228,
+        20
+      ],
+      [
+        28,
+        9,
+        242
+      ]
+    ]
+  },
+  "shapes": [
+    {
+      "source": "L",
+      "output": [
+        4,
+        4
+      ],
+      "width": 1,
+      "height": 1,
+      "tiles": 1,
+      "pad": 16,
+      "whole": false,
+      "input_pixels": 25600,
+      "ns": 23106153,
+      "cpu_ns": 4416689,
+      "rss_kib": 648124,
+      "sha256": "c90f6c05e2c365e0670039343a6a041870509d1ccb98a68bdf19a787f97a3f37",
+      "png_bytes": 90,
+      "execute_rc": 0,
+      "decode": 531445,
+      "tile": 1058891,
+      "copy_in": 168586,
+      "execute": 18884194,
+      "copy_out": 1699088,
+      "stitch": 302400,
+      "encode": 422569,
+      "other": 38980
+    },
+    {
+      "source": "RGBA",
+      "output": [
+        332,
+        244
+      ],
+      "width": 83,
+      "height": 61,
+      "tiles": 1,
+      "pad": 16,
+      "whole": false,
+      "input_pixels": 25600,
+      "ns": 57648369,
+      "cpu_ns": 38313890,
+      "rss_kib": 648124,
+      "sha256": "db60b716ca56f30d6e3058f952033f7e6e34e9fc5260695a0598059eddf37d0d",
+      "png_bytes": 157111,
+      "execute_rc": 0,
+      "decode": 531675,
+      "tile": 765969,
+      "copy_in": 167794,
+      "execute": 18926612,
+      "copy_out": 1632941,
+      "stitch": 4664236,
+      "encode": 30918871,
+      "other": 40271
+    },
+    {
+      "source": "RGB",
+      "output": [
+        512,
+        512
+      ],
+      "width": 128,
+      "height": 128,
+      "tiles": 1,
+      "pad": 16,
+      "whole": false,
+      "input_pixels": 25600,
+      "ns": 107833857,
+      "cpu_ns": 87461534,
+      "rss_kib": 648124,
+      "sha256": "562e3f2956de30388b3e6b7e24c039489ce717a4ed6a1f4dd30eed73b98ed1d3",
+      "png_bytes": 429486,
+      "execute_rc": 0,
+      "decode": 947389,
+      "tile": 687280,
+      "copy_in": 155690,
+      "execute": 18894424,
+      "copy_out": 1513605,
+      "stitch": 14937553,
+      "encode": 70654768,
+      "other": 43148
+    },
+    {
+      "source": "RGB",
+      "output": [
+        596,
+        332
+      ],
+      "width": 149,
+      "height": 83,
+      "tiles": 2,
+      "pad": 16,
+      "whole": false,
+      "input_pixels": 51200,
+      "ns": 107427664,
+      "cpu_ns": 68775665,
+      "rss_kib": 648124,
+      "sha256": "8430389386ccbc09b400f68fc55863701c186f434a6b5e3dfd95a8853060479d",
+      "png_bytes": 286418,
+      "execute_rc": 0,
+      "decode": 885409,
+      "tile": 1451834,
+      "copy_in": 310130,
+      "execute": 37793410,
+      "copy_out": 3087212,
+      "stitch": 11131892,
+      "encode": 52674796,
+      "other": 92981
+    },
+    {
+      "source": "RGB",
+      "output": [
+        388,
+        1004
+      ],
+      "width": 97,
+      "height": 251,
+      "tiles": 2,
+      "pad": 16,
+      "whole": false,
+      "input_pixels": 51200,
+      "ns": 174775842,
+      "cpu_ns": 134813789,
+      "rss_kib": 648124,
+      "sha256": "4dd1bc8f8d430396d58426fdb7a5f81f896ad7932a0047d16edf19bed6f0603e",
+      "png_bytes": 719475,
+      "execute_rc": 0,
+      "decode": 1297435,
+      "tile": 1261518,
+      "copy_in": 312358,
+      "execute": 37813224,
+      "copy_out": 3101754,
+      "stitch": 22348933,
+      "encode": 108519597,
+      "other": 121023
+    }
+  ],
+  "calls": 9
+}

@@ -2,6 +2,11 @@
 
 统一整理鲲鹏服务器和昇腾开发板上的实机实验、技术博客、复现脚本与公开数值结果。后续实验继续新增子目录，统一在本仓库维护。
 
+## 图片放大与构建归档
+
+- [昇腾 310B1 部署Real-ESRGAN 实战](orangepi-ascend-realesrgan/blog.md)用一张自制板卡图走通 ONNX、ATC 和 pyACL，逐处核对接口轮廓、走线和小字。[三列同尺度对比](orangepi-ascend-realesrgan/assets/details.png) · [分块误差热图](orangepi-ascend-realesrgan/assets/heatmap.png) · [部署与复核](orangepi-ascend-realesrgan/README.md)
+- [鲲鹏服务器横向对比毕昇和 GCC 编译 Zstandard](kunpeng-bisheng-zstd/blog.md)用同一份源码构建四套程序，分开测量全量构建、单核压缩、多线程归档和恢复。[构建成本](kunpeng-bisheng-zstd/assets/build.png) · [线程扩展性](kunpeng-bisheng-zstd/assets/scaling.png) · [复现与复核](kunpeng-bisheng-zstd/README.md)
+
 ## 小模型部署
 
 - [昇腾 310B1 上的 YOLOX-Nano 与 Tiny](orangepi-ascend-yolox/blog.md)从 ATC 编译到 pyACL 画框，按 5,000 张图片对照 CPU 与 NPU 的检测结果，拆分解码、传输、执行与后处理时间。[实机检测效果](orangepi-ascend-yolox/assets/examples.png) · [部署与复核](orangepi-ascend-yolox/README.md)
@@ -37,8 +42,10 @@
 | 鲲鹏 TaiShan-v110 | Kokoro 中文语音合成、线程数与实时率 | [技术博客](kunpeng-kokoro-tts/blog.md) | [项目说明](kunpeng-kokoro-tts/README.md) |
 | 昇腾 Ascend310B1 / Orange Pi AIpro | YOLOX 目标检测、OM 转换、整图延迟和召回率 | [技术博客](orangepi-ascend-yolox/blog.md) | [项目说明](orangepi-ascend-yolox/README.md) |
 | 鲲鹏 TaiShan-v110 | SenseVoiceSmall 普通话识别、动态量化、并发转写 | [技术博客](kunpeng-sensevoice/blog.md) | [项目说明](kunpeng-sensevoice/README.md) |
+| 昇腾 Ascend310B1 / Orange Pi AIpro | 昇腾 310B1 部署Real-ESRGAN 实战 | [部署教程](orangepi-ascend-realesrgan/blog.md) | [项目说明](orangepi-ascend-realesrgan/README.md) |
+| 鲲鹏 TaiShan-v110 | 鲲鹏服务器横向对比毕昇和 GCC 编译 Zstandard | [实验报告](kunpeng-bisheng-zstd/blog.md) | [项目说明](kunpeng-bisheng-zstd/README.md) |
 
-共 24 个独立项目。各篇正文记录具体软硬件、应用输入或微基准、计时范围和适用边界。
+共 26 个独立项目。各篇正文记录具体软硬件、应用输入或微基准、计时范围和适用边界。
 
 ## 仓库结构
 
@@ -57,6 +64,7 @@ huawei-computing-practice/
 ├── kunpeng-aos-soa/
 ├── kunpeng-kokoro-tts/
 ├── kunpeng-sensevoice/
+├── kunpeng-bisheng-zstd/
 ├── orangepi-ascend-onnx-om-lab/
 ├── orangepi-ascend-async-streams/
 ├── orangepi-ascend-resource-reuse/
@@ -68,7 +76,8 @@ huawei-computing-practice/
 ├── orangepi-ascend-dynamic-batch/
 ├── orangepi-ascend-model-handoff/
 ├── orangepi-ascend-ppocrv4/
-└── orangepi-ascend-yolox/
+├── orangepi-ascend-yolox/
+└── orangepi-ascend-realesrgan/
 ```
 
 各项目都是普通目录，一次克隆即可获取完整公开内容：

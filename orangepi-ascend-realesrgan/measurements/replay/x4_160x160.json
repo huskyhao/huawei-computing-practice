@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "atc",
+    "--model=../../models/x4.onnx",
+    "--framework=5",
+    "--input_format=NCHW",
+    "--input_shape=rgb:1,3,160,160",
+    "--soc_version=Ascend310B1",
+    "--output=../../models/x4_160x160"
+  ],
+  "cwd": "logs/atc_x4_160x160",
+  "atc_rc": 0,
+  "ns": 242941840972,
+  "onnx_sha256": "fdd85ffa03d6a07f926b17d2d8c19b7fb46f073280a0bfa13a6bc0adc3f13264",
+  "om_sha256": "055aea59f959426ff1a58d0e311ffec660153f6d1811145178686fef2203b5ae",
+  "om_bytes": 2959271,
+  "height": 160,
+  "width": 160
+}
